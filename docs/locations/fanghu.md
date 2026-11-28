@@ -10,7 +10,7 @@ tags:
   faction:
     - 仙舟联盟
   location:
-    - 方壶
+    - 仙舟「方壶」
   group:
     - 仙舟诸舰
 navbox:

@@ -9,7 +9,7 @@ tags:
   faction:
     - 黄金裔
   location:
-    - 神悟树庭
+    - 翁法罗斯
   path:
     - 智识
   group:

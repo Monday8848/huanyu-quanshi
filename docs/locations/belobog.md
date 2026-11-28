@@ -6,7 +6,7 @@ parentLabel: 位于
 summary: 雅利洛-VI 仅存的城市，靠星核的热量撑过永冬，上层与下层被一道封闭的通道隔开
 tags:
   location:
-    - 雅利洛-VI
+    - 雅利洛-Ⅵ
   path:
     - 存护
   group:

@@ -13,7 +13,7 @@ tags:
   group:
     - 石心十人
   location:
-    - 千星城
+    - 二相乐园
 navbox:
   - stonehearts
 ---

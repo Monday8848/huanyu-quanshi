@@ -8,7 +8,7 @@ aliases:
   - 建木玄根
 tags:
   location:
-    - 罗浮
+    - 仙舟「罗浮」
   path:
     - 丰饶
   group:

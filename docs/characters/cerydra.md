@@ -10,7 +10,7 @@ tags:
   faction:
     - 黄金裔
   location:
-    - 奥赫玛
+    - 翁法罗斯
     - 许珀耳
   path:
     - 同谐

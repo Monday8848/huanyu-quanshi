@@ -10,7 +10,7 @@ tags:
   faction:
     - 仙舟联盟
   location:
-    - 罗浮
+    - 仙舟「罗浮」
   group:
     - 仙舟六司
 navbox:

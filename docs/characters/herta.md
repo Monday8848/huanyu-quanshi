@@ -9,7 +9,7 @@ tags:
   faction:
     - 天才俱乐部
   location:
-    - 黑塔空间站
+    - 空间站「黑塔」
   path:
     - 智识
   group:

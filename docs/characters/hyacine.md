@@ -10,8 +10,8 @@ tags:
   faction:
     - 黄金裔
   location:
-    - 晨昏之眼
-    - 奥赫玛
+    - 翁法罗斯
+    - 翁法罗斯
   path:
     - 记忆
   group:

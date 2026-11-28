@@ -10,7 +10,7 @@ tags:
   faction:
     - 黄金裔
   location:
-    - 斯缇科西亚
+    - 翁法罗斯
   path:
     - 虚无
   group:

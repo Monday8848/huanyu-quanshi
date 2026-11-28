@@ -10,7 +10,7 @@ tags:
   faction:
     - 仙舟联盟
   location:
-    - 玉阙
+    - 仙舟「玉阙」
   group:
     - 仙舟诸舰
 navbox:

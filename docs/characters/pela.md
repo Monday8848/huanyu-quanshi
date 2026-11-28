@@ -9,7 +9,7 @@ tags:
     - 贝洛伯格
     - 银鬃铁卫
   location:
-    - 贝洛伯格
+    - 雅利洛-Ⅵ
   path:
     - 虚无
   group:

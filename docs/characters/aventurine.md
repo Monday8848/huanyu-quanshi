@@ -11,7 +11,7 @@ tags:
     - 石心十人
   location:
     - 匹诺康尼
-    - 千星城
+    - 二相乐园
   path:
     - 存护
   group:

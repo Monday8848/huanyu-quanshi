@@ -8,7 +8,7 @@ tags:
   faction:
     - 仙舟联盟
   location:
-    - 朱明
+    - 仙舟「朱明」
   path:
     - 毁灭
   group:

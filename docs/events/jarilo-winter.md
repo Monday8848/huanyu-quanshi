@@ -11,7 +11,7 @@ tags:
   faction:
     - 星穹列车
   location:
-    - 雅利洛-VI
+    - 雅利洛-Ⅵ
   path:
     - 存护
   group:

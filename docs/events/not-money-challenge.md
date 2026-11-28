@@ -8,7 +8,7 @@ tags:
   faction:
     - 星际和平公司
   location:
-    - 千星城
+    - 二相乐园
   group:
     - 主线事件
 ---

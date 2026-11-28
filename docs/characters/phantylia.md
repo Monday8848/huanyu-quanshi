@@ -9,7 +9,7 @@ tags:
   faction:
     - 反物质军团
   location:
-    - 罗浮
+    - 仙舟「罗浮」
   path:
     - 毁灭
   group:

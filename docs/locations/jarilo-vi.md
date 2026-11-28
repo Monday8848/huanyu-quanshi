@@ -6,7 +6,7 @@ aliases:
   - 雅利洛
 tags:
   location:
-    - 雅利洛-VI
+    - 雅利洛-Ⅵ
   path:
     - 存护
   group:

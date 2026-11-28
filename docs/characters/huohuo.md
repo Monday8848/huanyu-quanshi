@@ -8,7 +8,7 @@ tags:
   faction:
     - 仙舟联盟
   location:
-    - 罗浮
+    - 仙舟「罗浮」
   path:
     - 丰饶
   group:

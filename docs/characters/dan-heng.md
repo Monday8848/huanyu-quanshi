@@ -11,7 +11,7 @@ tags:
   faction:
     - 星穹列车
   location:
-    - 罗浮
+    - 仙舟「罗浮」
   path:
     - 巡猎
   group:

@@ -8,7 +8,7 @@ tags:
   faction:
     - 星际和平公司
   location:
-    - 黑塔空间站
+    - 空间站「黑塔」
   path:
     - 毁灭
   group:

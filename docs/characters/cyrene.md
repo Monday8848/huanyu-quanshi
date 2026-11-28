@@ -11,7 +11,7 @@ tags:
   faction:
     - 黄金裔
   location:
-    - 哀丽秘榭
+    - 翁法罗斯
   path:
     - 记忆
   group:

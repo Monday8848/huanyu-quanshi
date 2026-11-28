@@ -8,7 +8,7 @@ tags:
   faction:
     - 贝洛伯格
   location:
-    - 贝洛伯格
+    - 雅利洛-Ⅵ
   group:
     - 大守护者
 navbox:

@@ -10,7 +10,7 @@ tags:
   faction:
     - 仙舟联盟
   location:
-    - 罗浮
+    - 仙舟「罗浮」
     - 匹诺康尼
   path:
     - 同谐

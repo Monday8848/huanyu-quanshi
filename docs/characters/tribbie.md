@@ -12,7 +12,7 @@ tags:
   faction:
     - 黄金裔
   location:
-    - 雅努萨波利斯
+    - 翁法罗斯
   path:
     - 同谐
   group:

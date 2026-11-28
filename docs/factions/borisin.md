@@ -10,7 +10,7 @@ tags:
   faction:
     - 丰饶之民
   location:
-    - 曜青
+    - 仙舟「曜青」
   path:
     - 丰饶
   group:

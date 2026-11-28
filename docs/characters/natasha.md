@@ -8,7 +8,7 @@ tags:
   faction:
     - 地火
   location:
-    - 贝洛伯格
+    - 雅利洛-Ⅵ
   path:
     - 丰饶
   group:

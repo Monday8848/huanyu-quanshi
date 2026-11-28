@@ -9,7 +9,7 @@ tags:
   faction:
     - 贝洛伯格
   location:
-    - 贝洛伯格
+    - 雅利洛-Ⅵ
   group:
     - 下层区
 navbox:

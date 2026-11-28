@@ -10,7 +10,7 @@ tags:
   faction:
     - 仙舟联盟
   location:
-    - 曜青
+    - 仙舟「曜青」
   group:
     - 仙舟诸舰
 navbox:

@@ -10,8 +10,8 @@ tags:
   faction:
     - 仙舟联盟
   location:
-    - 罗浮
-    - 方壶
+    - 仙舟「罗浮」
+    - 仙舟「方壶」
   path:
     - 不朽
   group:

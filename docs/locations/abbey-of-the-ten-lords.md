@@ -9,7 +9,7 @@ parent: 罗浮
 parentLabel: 位于
 tags:
   location:
-    - 罗浮
+    - 仙舟「罗浮」
   faction:
     - 仙舟联盟
   group:

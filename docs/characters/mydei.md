@@ -10,8 +10,8 @@ tags:
   faction:
     - 黄金裔
   location:
-    - 悬锋城
-    - 奥赫玛
+    - 翁法罗斯
+    - 翁法罗斯
   path:
     - 毁灭
   group:
