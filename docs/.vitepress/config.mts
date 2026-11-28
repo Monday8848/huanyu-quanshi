@@ -4,6 +4,118 @@ import { autoLinkPlugin } from './plugins/auto-link'
 
 const base = process.env.DOCS_BASE || '/'
 
+/* ---------- 站内搜索 ----------
+ *
+ * VitePress 默认的 MiniSearch 按空白与标点切词，中文没有空格，
+ * 一整段中文会变成一个 token，只有落在段首的词才可能命中。
+ * 这里改成：汉字按二元组切（任意两个字都能被搜到），拉丁字母与数字按词切。
+ *
+ * 这些函数会被序列化后下发到浏览器（VitePress 用 toString 传递函数），
+ * 因此必须自包含，不能引用外部变量。
+ */
+
+const searchTokenize = (text: string): string[] => {
+  const tokens: string[] = []
+  const latin = text.toLowerCase().match(/[\p{Script=Latin}\p{N}]+/gu)
+  if (latin) tokens.push(...latin)
+  const cjk = text.match(/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\u3005]+/gu)
+  if (cjk) {
+    for (const run of cjk) {
+      if (run.length === 1) {
+        tokens.push(run)
+        continue
+      }
+      for (let i = 0; i < run.length - 1; i++) tokens.push(run.slice(i, i + 2))
+    }
+  }
+  return tokens
+}
+
+// 按页面类型加权：设定词条优先，书籍与物品降权，
+// 否则搜「公司」会先出一条遗器，搜「贝洛伯格」会先出遗器套装
+const searchBoostDocument = (id: string): number => {
+  const path = id.split('#')[0]
+  let base = 1.3
+  if (path.includes('/books/')) base = 0.45
+  else if (path.includes('/items/')) base = 1.1
+  else if (path.includes('/events/')) base = 1
+  else if (path.includes('/tags')) base = 0.6
+  else if (/\/$/.test(path) || path.endsWith('.html')) base = 0.6
+  // 无锚点的是整页入口文档，搜词条名时应该先给出这一条
+  return base * (id.includes('#') ? 1 : 2.2)
+}
+
+// 词条的 aliases 只存在于 frontmatter，默认不会进索引。
+// 渲染索引副本时把别名插到一级标题之后，让「公司」「Kafka」这类别名也能命中词条本身。
+// 注意：这里不能用 gray-matter，函数会被序列化下发到浏览器，必须自包含。
+const searchRender = (mdSrc: string, env: any, md: any) => {
+  const aliases: string[] = []
+  const fm = /^---\r?\n([\s\S]*?)\r?\n---/.exec(mdSrc)
+  if (fm) {
+    const block = fm[1]
+    if (/^search:[ \t]*false[ \t]*$/m.test(block)) return ''
+    const list = /^aliases:[ \t]*\r?\n((?:[ \t]+-[ \t]*.+\r?\n?)+)/m.exec(block)
+    if (list) {
+      for (const line of list[1].split('\n')) {
+        const v = line.replace(/^[ \t]*-[ \t]*/, '').trim()
+        if (v) aliases.push(v.replace(/^["']|["']$/g, ''))
+      }
+    } else {
+      const inline = /^aliases:[ \t]*\[(.+)\]/m.exec(block)
+      if (inline) {
+        for (const v of inline[1].split(',')) {
+          const t = v.trim().replace(/^["']|["']$/g, '')
+          if (t) aliases.push(t)
+        }
+      }
+    }
+  }
+  let src = mdSrc
+  if (aliases.length) {
+    const at = src.search(/^## /m)
+    const aliasBlock = '\n\n' + aliases.join('、') + '\n\n'
+    src = at >= 0 ? src.slice(0, at) + aliasBlock + src.slice(at) : src + aliasBlock
+  }
+  return md.render(src, env)
+}
+
+// 官方切分逻辑 + 长节截断 + 去掉纯导航小节，控制索引体积
+const searchSplitSections = (file: string, html: string) => {
+  const headingRegex = /<h(\d*).*?>(.*?<a.*? href="#.*?".*?>.*?<\/a>)<\/h\1>/gi
+  const headingContentRegex = /(.*?)<a.*? href="#(.*?)".*?>.*?<\/a>/i
+  const skip = /^(相关条目|关联条目|相关词条|参见|导航|目录|未知)$/
+  const parts = html.split(headingRegex)
+  parts.shift()
+  const sections: { anchor: string; titles: string[]; text: string }[] = []
+  let parentTitles: string[] = []
+  for (let i = 0; i < parts.length; i += 3) {
+    const level = parseInt(parts[i], 10) - 1
+    const heading = parts[i + 1]
+    const headingResult = headingContentRegex.exec(heading)
+    const title = (headingResult?.[1] ?? '').replace(/<[^>]*>/g, '').trim()
+    // 一级标题代表整个词条：不带锚点，命中后直接跳到页面顶部，
+    // 这样「搜词条名」得到的是词条入口，而不是页内某个小节
+    const anchor = level === 0 ? '' : (headingResult?.[2] ?? '')
+    const content = parts[i + 2]
+    if (!title || !content || skip.test(title)) continue
+    let titles = parentTitles.slice(0, level)
+    titles[level] = title
+    titles = titles.filter(Boolean)
+    let text = content.replace(/<[^>]*>/g, '')
+    // 书籍正文只留开头，避免几百本书把索引撑到十几兆；
+    // 设定词条是主要检索目标，保留更长的上下文
+    const limit = file.includes('/books/') ? 300 : 900
+    if (text.length > limit) text = text.slice(0, limit)
+    sections.push({ anchor, titles, text })
+    if (level === 0) {
+      parentTitles = [title]
+    } else {
+      parentTitles[level] = title
+    }
+  }
+  return sections
+}
+
 /* ---------- 构建期读取条目数据，生成侧栏 ---------- */
 
 const DATA_FILE = new URL('./data/entries.json', import.meta.url)
@@ -249,6 +361,25 @@ export default defineConfig({
     search: {
       provider: 'local',
       options: {
+        // 索引渲染与切分由 VitePress 直接从 options 上取
+        _render: searchRender,
+        miniSearch: {
+          _splitIntoSections: searchSplitSections,
+          options: {
+            tokenize: searchTokenize
+          },
+          searchOptions: {
+            // boostDocument 属于检索参数，不随索引构建走
+            boostDocument: searchBoostDocument,
+            // 中文按二元组切分后，AND 近似于「原文包含这个词组」
+            combineWith: 'AND',
+            prefix: false,
+            fuzzy: false,
+            // b 越小越不惩罚长正文；0.6 让词条页不被短小的书摘压过去
+            bm25: { k: 1.2, b: 0.6, d: 0.5 },
+            boost: { title: 8, titles: 4, text: 1 }
+          }
+        },
         translations: {
           button: { buttonText: '搜索', buttonAriaLabel: '搜索' },
           modal: {
