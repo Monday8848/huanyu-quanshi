@@ -4,6 +4,8 @@ type: location
 summary: 被永冬笼罩的冰封星球，星核落在星球深处，唯一的城市贝洛伯格靠一颗星核的热量活了下来
 aliases:
   - 雅利洛
+  - 雅利洛-Ⅵ
+  - 雅利洛Ⅵ
 tags:
   location:
     - 雅利洛-Ⅵ
