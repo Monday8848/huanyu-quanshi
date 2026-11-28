@@ -47,4 +47,4 @@ navbox:
 
 - [罗浮](/locations/luofu)
 - [流云渡](/locations/cloudford) · [迴星港](/locations/stargazer-navalia) · [丹鼎司](/locations/alchemy-commission) · [太卜司](/locations/divination-commission)
-- 天舶司
+- [天舶司](/factions/sky-faring-commission)
