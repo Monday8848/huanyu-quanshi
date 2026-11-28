@@ -75,7 +75,7 @@ pageClass: home-page
 <a class="hq-vol" href="./books/">
 <span class="hq-num">07 / 书籍</span>
 <h3>官方写了什么</h3>
-<p>游戏内全部阅读物原文：《星神论》《大敌名录》、信件与录音，一册一条，展开即读。</p>
+<p>游戏内全部阅读物原文：《易镜窥奥》《大敌名录》、信件与录音，一册一条，展开即读。</p>
 <span class="hq-arrow"><EntryCount type="book" /> 条已收录 →</span>
 </a>
 </div>

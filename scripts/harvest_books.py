@@ -20,6 +20,7 @@ harvest_books.py — 从 raw/bwiki 的 BWIKI 书籍页生成 docs/books/*.md
 import re
 import sys
 import json
+import html
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -44,6 +45,24 @@ KIND = {
     '磁带': '音像', '卡带': '音像', '录像带': '音像',
     '石碑': '石碑铭刻', '拓印': '石碑铭刻', '如意': '石碑铭刻',
     '回响': '回响寄语', '寄语': '回响寄语',
+}
+
+# 书名之外的通称与篇名，人工确认后补入（BWIKI 页面上不一定写）
+EXTRA_ALIASES = {
+    '《易镜窥奥》': ['稽神篇', '星神论'],
+}
+
+# BWIKI 页面描述为空时的补写（内容取自原文）
+EXTRA_SUMMARY = {
+    '步离人民歌集': '罗浮善宏学宫博士宗光整理的步离人口传史诗与歌谣，共二百五十一篇。',
+}
+
+# 词条正文的补充说明，插在「基本信息」表之后
+EXTRA_NOTES = {
+    '《易镜窥奥》': (
+        '本书分四篇，其中**稽神篇**总论星神，并分述司命、天君、祸祖三类共九位，'
+        '是站内各星神词条的主要引文来源。'
+    ),
 }
 
 COPYRIGHT_NOTE = (
@@ -199,9 +218,8 @@ def replace_simple_templates(text):
 
 
 def convert_html(text):
-    # wikitext 粗体/斜体最先处理，避免与 <center> 的 ** 包裹叠加出 ****
-    text = re.sub(r"'''([^']+?)'''", r'**\1**', text)
-    text = re.sub(r"''([^']+?)''", r'*\1*', text)
+    # wikitext 的 ''''/'' 放到标签兜底之后再转（见下方），
+    # 否则 ''X*Y*Z'' 这类嵌套斜体会和 markdown 的 * 互相配对，转出一串孤立的星号
 
     # tabber → 多个小节
     def tabber_repl(m):
@@ -224,7 +242,30 @@ def convert_html(text):
     text = FOOTNOTE_RE.sub(
         lambda m: f'（编者注：{m.group(1).strip()}）' if m.group(1) else '', text)
 
-    # center → 粗体行（内容已是粗体则只包裹换行，避免 ****）
+    # 字符级替换。标签名后必须紧跟空白或 '>'，
+    # 否则 <b[^>]*> 会匹配到 <br>、<s[^>]*> 会匹配到 <span>，
+    # 把成段正文吞进一对 ** 里（表现为行尾孤零零的 **）
+    def tag(name, repl):
+        nonlocal text
+        text = re.sub(rf'<{name}(?:\s[^>]*)?>(.*?)</{name}>', repl, text, flags=re.S | re.I)
+
+    def emphasis(m):
+        # 原文有时在斜体内部再套一层 *字*，两层斜体渲染上等同，
+        # 内层星号会让 markdown 配对错位，直接去掉
+        inner = re.sub(r'\*([^*\n]+)\*', r'\1', m.group(1))
+        return f'*{inner}*'
+
+    tag('b', r'**\1**')
+    tag('strong', r'**\1**')
+    text = re.sub(r'<i(?:\s[^>]*)?>(.*?)</i>', emphasis, text, flags=re.S | re.I)
+    text = re.sub(r'<em(?:\s[^>]*)?>(.*?)</em>', emphasis, text, flags=re.S | re.I)
+    tag('s', r'~~\1~~')
+    tag('del', r'~~\1~~')
+    tag('strike', r'~~\1~~')
+    # u / font / span / div / p / nowiki：剥壳保文字
+    text = re.sub(r'</?(u|font|span|div|p|nowiki)(\s[^>]*)?/?>', '', text, flags=re.I)
+    # center → 粗体行。必须在 b/span 转写之后，
+    # 否则 <center><span><b>X</b></span></center> 会先被包一层 **，再转出 ****X****
     def center_repl(m):
         inner = m.group(1).strip()
         if not inner:
@@ -234,23 +275,23 @@ def convert_html(text):
         return f'\n\n**{inner}**\n\n'
     text = re.sub(r'<center[^>]*>(.*?)</center>', center_repl, text, flags=re.S | re.I)
 
-    # 字符级替换
-    text = re.sub(r'<b[^>]*>(.*?)</b>', r'**\1**', text, flags=re.S | re.I)
-    text = re.sub(r'<strong[^>]*>(.*?)</strong>', r'**\1**', text, flags=re.S | re.I)
-    text = re.sub(r'<i[^>]*>(.*?)</i>', r'*\1*', text, flags=re.S | re.I)
-    text = re.sub(r'<em[^>]*>(.*?)</em>', r'*\1*', text, flags=re.S | re.I)
-    text = re.sub(r'<s[^>]*>(.*?)</s>', r'~~\1~~', text, flags=re.S | re.I)
-    text = re.sub(r'<del[^>]*>(.*?)</del>', r'~~\1~~', text, flags=re.S | re.I)
-    text = re.sub(r'<strike[^>]*>(.*?)</strike>', r'~~\1~~', text, flags=re.S | re.I)
-    # u / font / span / div / p / nowiki：剥壳保文字
-    text = re.sub(r'</?(u|font|span|div|p|nowiki)(\s[^>]*)?/?>', '', text, flags=re.I)
     # 残余闭合标签兜底
     text = re.sub(r'</?[a-zA-Z][^>]*>', '', text)
 
-    # 换行与实体
-    text = re.sub(r'<br\s*/?>', '\n', text, flags=re.I)
-    text = text.replace('&nbsp;', ' ').replace('&amp;', '&')
-    text = text.replace('&lt;', '<').replace('&gt;', '>')
+    # wikitext 斜体：转成 <em> 而非 *，内层若已有 *X* 一并转掉，
+    # 斜体套斜体在渲染上仍是斜体，不会出现裸露的星号
+    def italic_repl(m):
+        inner = re.sub(r'\*([^*\n]+)\*', r'\1', m.group(1))
+        return f'*{inner}*'
+    text = re.sub(r"'''([^'\n<>]+?)'''", r'**\1**', text)
+    text = re.sub(r"''([^'\n<>]+?)''", italic_repl, text)
+
+
+    # 换行与实体。保留 <br>：Markdown 的单个换行会塌成空格，
+    # 而游戏内原文大量用单换行分行（诗句、名单、条目），必须硬换行
+    text = re.sub(r'<br\s*/?>', '<br>', text, flags=re.I)
+    # 实体统一还原（&nbsp; &bull; &mdash; 等），避免残留在标题与正文里
+    text = html.unescape(text).replace('\xa0', ' ')
 
     # 内链 → 纯文字（站内词条链接交给 auto-link 处理）
     text = re.sub(r'\[\[[^\]|]*\|([^\]]*)\]\]', r'\1', text)
@@ -317,7 +358,7 @@ def frontmatter(meta, tags_loc, tags_kind, aliases):
 
 
 def build_volume_section(vol, index, single):
-    name = (vol.get('名称') or '').strip() or f'第{index + 1}卷'
+    name = convert_content(vol.get('名称') or '').strip() or f'第{index + 1}卷'
     obtain = convert_content(vol.get('获取方式') or '')
     content = convert_content(vol.get('内容') or '')
     head = name if not single else '全文'
@@ -333,6 +374,8 @@ def build_volume_section(vol, index, single):
 
 def build_page(meta, volumes, page_title):
     title = meta.get('书籍名') or page_title
+    if not (meta.get('描述') or '').strip() and title in EXTRA_SUMMARY:
+        meta['描述'] = EXTRA_SUMMARY[title]
     desc = convert_content(meta.get('描述') or '')
     region = REGION.get(meta.get('所属', '').strip()) or '其他'
     kind_raw = re.sub(r'<!--.*?-->', '', meta.get('类型', '')).strip()
@@ -349,6 +392,9 @@ def build_page(meta, volumes, page_title):
     m = re.match(r'^([^\uFF1A:·]{3,})[\uFF1A:·]', bare)
     if m and m.group(1) not in aliases:
         aliases.append(m.group(1))
+    for extra in EXTRA_ALIASES.get(title, []):
+        if extra not in aliases:
+            aliases.append(extra)
 
     single = len(volumes) == 1
     parts = [frontmatter(meta, tags_loc, tags_kind, aliases), '']
@@ -366,6 +412,10 @@ def build_page(meta, volumes, page_title):
     if meta.get('编号'):
         rows.append(f'| 游戏内编号 | {meta["编号"]} |')
     parts.append('\n'.join(rows) + '\n')
+
+    note = EXTRA_NOTES.get(title)
+    if note:
+        parts.append('\n' + note + '\n')
 
     for i, vol in enumerate(volumes):
         parts.append(build_volume_section(vol, i, single))

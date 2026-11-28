@@ -35,14 +35,12 @@ const searchTokenize = (text: string): string[] => {
 // 否则搜「公司」会先出一条遗器，搜「贝洛伯格」会先出遗器套装
 const searchBoostDocument = (id: string): number => {
   const path = id.split('#')[0]
-  let base = 1.3
-  if (path.includes('/books/')) base = 0.45
-  else if (path.includes('/items/')) base = 1.1
-  else if (path.includes('/events/')) base = 1
-  else if (path.includes('/tags')) base = 0.6
-  else if (/\/$/.test(path) || path.endsWith('.html')) base = 0.6
-  // 无锚点的是整页入口文档，搜词条名时应该先给出这一条
-  return base * (id.includes('#') ? 1 : 2.2)
+  if (path.includes('/books/')) return 0.45
+  if (path.includes('/items/')) return 1.1
+  if (path.includes('/events/')) return 1
+  if (path.includes('/tags')) return 0.6
+  if (/\/$/.test(path) || path.endsWith('.html')) return 0.6
+  return 1.3
 }
 
 // 词条的 aliases 只存在于 frontmatter，默认不会进索引。
@@ -54,19 +52,36 @@ const searchRender = (mdSrc: string, env: any, md: any) => {
   if (fm) {
     const block = fm[1]
     if (/^search:[ \t]*false[ \t]*$/m.test(block)) return ''
-    const list = /^aliases:[ \t]*\r?\n((?:[ \t]+-[ \t]*.+\r?\n?)+)/m.exec(block)
-    if (list) {
-      for (const line of list[1].split('\n')) {
-        const v = line.replace(/^[ \t]*-[ \t]*/, '').trim()
-        if (v) aliases.push(v.replace(/^["']|["']$/g, ''))
-      }
-    } else {
-      const inline = /^aliases:[ \t]*\[(.+)\]/m.exec(block)
-      if (inline) {
-        for (const v of inline[1].split(',')) {
-          const t = v.trim().replace(/^["']|["']$/g, '')
-          if (t) aliases.push(t)
+    // aliases 可能是行内数组，也可能是列表；列表项还常写成折叠块（- >- 换行取值），
+    // 直接按 `- xxx` 取会拿到 `>-` 本身，这里逐行扫，遇到块标记就取下一行
+    let inAliases = false
+    let pending = false
+    for (const line of block.split(/\r?\n/)) {
+      if (!line.trim()) continue
+      if (/^[A-Za-z_]/.test(line)) {
+        inAliases = /^aliases:/.test(line)
+        pending = false
+        const inline = /^aliases:[ \t]*\[(.+)\]/.exec(line)
+        if (inline) {
+          for (const v of inline[1].split(',')) {
+            const t = v.trim().replace(/^["']|["']$/g, '')
+            if (t) aliases.push(t)
+          }
         }
+        continue
+      }
+      if (!inAliases) continue
+      let v = line.trim().replace(/^-[ \t]*/, '')
+      if (/^[>|][-+]?$/.test(v)) {
+        pending = true
+        continue
+      }
+      v = v.replace(/^["']|["']$/g, '').trim()
+      if (!v) continue
+      // 只有列表项或折叠块的值才算别名
+      if (pending || /^[ \t]*-/.test(line)) {
+        aliases.push(v)
+        pending = false
       }
     }
   }
@@ -79,39 +94,54 @@ const searchRender = (mdSrc: string, env: any, md: any) => {
   return md.render(src, env)
 }
 
-// 官方切分逻辑 + 长节截断 + 去掉纯导航小节，控制索引体积
+// 索引切分：默认每个标题一节，词条页会碎成十几个文档，
+// 既拖慢索引加载，也让「搜词条名」散落在各个小节里。
+// 这里改成整页一条；只有内容极长的聚合册（几十本阅读物合成一页）才按二级标题切。
 const searchSplitSections = (file: string, html: string) => {
   const headingRegex = /<h(\d*).*?>(.*?<a.*? href="#.*?".*?>.*?<\/a>)<\/h\1>/gi
   const headingContentRegex = /(.*?)<a.*? href="#(.*?)".*?>.*?<\/a>/i
-  const skip = /^(相关条目|关联条目|相关词条|参见|导航|目录|未知)$/
+  // 基本信息是 fixed 表格，进索引只会让「星际和平公司」「3027」这类值挤掉正文
+  const skip = /^(相关条目|关联条目|相关词条|参见|导航|目录|未知|基本信息)$/
+  const isBook = file.includes('/books/')
   const parts = html.split(headingRegex)
   parts.shift()
-  const sections: { anchor: string; titles: string[]; text: string }[] = []
-  let parentTitles: string[] = []
+
+  const items: { level: number; anchor: string; title: string; text: string }[] = []
   for (let i = 0; i < parts.length; i += 3) {
     const level = parseInt(parts[i], 10) - 1
     const heading = parts[i + 1]
-    const headingResult = headingContentRegex.exec(heading)
-    const title = (headingResult?.[1] ?? '').replace(/<[^>]*>/g, '').trim()
-    // 一级标题代表整个词条：不带锚点，命中后直接跳到页面顶部，
-    // 这样「搜词条名」得到的是词条入口，而不是页内某个小节
-    const anchor = level === 0 ? '' : (headingResult?.[2] ?? '')
-    const content = parts[i + 2]
-    if (!title || !content || skip.test(title)) continue
-    let titles = parentTitles.slice(0, level)
-    titles[level] = title
-    titles = titles.filter(Boolean)
-    let text = content.replace(/<[^>]*>/g, '')
-    // 书籍正文只留开头，避免几百本书把索引撑到十几兆；
-    // 设定词条是主要检索目标，保留更长的上下文
-    const limit = file.includes('/books/') ? 300 : 900
+    const m = headingContentRegex.exec(heading)
+    const title = (m?.[1] ?? '').replace(/<[^>]*>/g, '').trim()
+    const anchor = m?.[2] ?? ''
+    const text = (parts[i + 2] ?? '').replace(/<[^>]*>/g, '')
+    if (!title || !text || skip.test(title)) continue
+    items.push({ level, anchor, title, text })
+  }
+  if (!items.length) return []
+
+  const pageTitle = items.find((s) => s.level === 0)?.title ?? ''
+  const total = items.reduce((n, s) => n + s.text.length, 0)
+
+  // 常规页面：整页一条，命中即进词条
+  if (total <= 24000) {
+    let text = items.map((s) => s.text).join('\n')
+    // 书籍正文只是附带命中，字数压到最低；词条页才是检索主体
+    const limit = isBook ? 150 : 320
     if (text.length > limit) text = text.slice(0, limit)
-    sections.push({ anchor, titles, text })
-    if (level === 0) {
-      parentTitles = [title]
-    } else {
-      parentTitles[level] = title
-    }
+    return [{ anchor: '', titles: [pageTitle || items[0].title], text }]
+  }
+
+  // 长聚合册：按二级及以上的标题分节，节内只留开头
+  const sections: { anchor: string; titles: string[]; text: string }[] = []
+  const parents: string[] = []
+  for (const it of items) {
+    if (it.level > 1) continue
+    const titles = it.level === 0 ? [it.title] : [pageTitle, it.title].filter(Boolean)
+    parents.length = 0
+    parents.push(...titles)
+    let text = it.text
+    if (text.length > 300) text = text.slice(0, 300)
+    sections.push({ anchor: it.level === 0 ? '' : it.anchor, titles, text })
   }
   return sections
 }
@@ -329,6 +359,9 @@ export default defineConfig({
   ],
 
   markdown: {
+    // 游戏内阅读物大量用单换行分行（诗句、名单、条目），
+    // 默认的软换行会把这些行塌成一段，这里改为硬换行
+    breaks: true,
     config: md => {
       md.use(autoLinkPlugin)
     }

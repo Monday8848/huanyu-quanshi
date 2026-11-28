@@ -218,21 +218,9 @@ h1, h2, h3, h4, .hq-serif {
   color: var(--hq-gold) !important;
 }
 
-/* 搜索框 */
+/* 搜索框：主题自带的按钮已由 HqSearch.vue 取代 */
 .VPNavBarSearch {
-  padding-left: 30px;
-}
-
-.DocSearch-Button,
-.VPNavBarSearch .DocSearch-Button {
-  background: rgba(255, 255, 255, 0.03);
-  border: 1px solid var(--hq-line-soft);
-  border-radius: 4px;
-}
-
-.DocSearch-Button:hover {
-  border-color: var(--hq-line);
-  background: rgba(212, 168, 75, 0.05);
+  display: none !important;
 }
 
 /* ---------- 5. 侧栏 ---------- */

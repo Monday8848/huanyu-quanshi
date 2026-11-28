@@ -5,7 +5,7 @@
 3. 内链 slug 有效性
 4. 正文句子 vs TextMap 官方原文抽样比对（书籍+任务）
 """
-import os, re, json, glob, random, sys
+import os, re, json, glob, random, sys, html
 
 ROOT = "/workspace/寰宇全事/docs"
 TM = "/workspace/寰宇全事/raw/gamedata/TextMapCHS.json"
@@ -82,26 +82,18 @@ def clean_official(t):
 
 tm_texts = [clean_official(v) for v in tm_raw.values() if len(v) >= 30]
 # 归一化：去空白，统一省略号/引号/破折号
-PUNCT = (
-    " \n\t\u3000"
-    "。．，、；：？!"
-    "\uff02\uff07\uff08\uff09"
-    "\u201c\u201d\u2018\u2019"
-    "（）()《》〈〉「」『』【】"
-    "…·⋯—～~-―,.:;?!"
-)
 def normalize(s):
-    s = s.replace("⋯", "…").replace("。。。。。。", "……").replace("。。。", "…")
-    for p in PUNCT:
-        s = s.replace(p, "")
-    return s
+    # 只留文字：正文里有 markdown 标记、<br>、实体引用，标点用法也和官方不一致，
+    # 逐类剥离容易漏，直接取汉字/字母/数字做子串比对
+    s = re.sub(r"<[^>]*>", "", s)
+    s = html.unescape(s)
+    return re.sub(r"[^0-9A-Za-z\u4e00-\u9fff]", "", s)
 
-tm_norm_set = None  # 惰性建
+tm_blob = ""  # 惰性建
 def build_index():
-    global tm_norm_set
-    tm_norm_set = set()
-    for t in tm_texts:
-        tm_norm_set.add(normalize(t))
+    global tm_blob
+    # 片段是整段的一部分，必须做子串查找；用 \x00 分隔避免跨条目误命中
+    tm_blob = "\x00".join(normalize(t) for t in tm_texts)
 
 # 抽样对象：书籍分卷正文 + 任务对话
 def iter_samples():
@@ -130,7 +122,7 @@ for name, par in iter_samples():
     if not frag:
         continue
     books_total += 1
-    if frag in tm_norm_set:
+    if frag in tm_blob:
         books_hit += 1
     else:
         misses.append((name, frag))
