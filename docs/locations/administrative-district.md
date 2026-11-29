@@ -24,7 +24,7 @@ navbox:
 | 项目 | 内容 |
 |------|------|
 | 类型 | 城区（上层区核心） |
-| 所属 | 雅利洛-Ⅵ · 贝洛伯格 |
+| 所属 | 雅利洛-Ⅵ • 贝洛伯格 |
 | 主要建筑 | 克里珀堡、永动机械厂、贝洛伯格历史文化博物馆、中心广场 |
 | 管理 | 银鬃铁卫 |
 | 关联事件 | [比雪原更遥远](/events/比雪原更遥远)、[星旅寻影](/events/星旅寻影) |
@@ -47,6 +47,6 @@ navbox:
 
 ## 相关条目
 
-- [贝洛伯格](/locations/belobog) · [雅利洛-Ⅵ](/locations/jarilo-vi)
-- [边缘通路](/locations/backwater-pass) · [城郊雪原](/locations/outlying-snow-plains)
-- [大矿区](/locations/great-mine) · [铆钉镇](/locations/rivet-town) · [磐岩镇](/locations/boulder-town) · [机械聚落](/locations/robot-settlement)
+- [贝洛伯格](/locations/belobog) • [雅利洛-Ⅵ](/locations/jarilo-vi)
+- [边缘通路](/locations/backwater-pass) • [城郊雪原](/locations/outlying-snow-plains)
+- [大矿区](/locations/great-mine) • [铆钉镇](/locations/rivet-town) • [磐岩镇](/locations/boulder-town) • [机械聚落](/locations/robot-settlement)

@@ -43,5 +43,5 @@ navbox:
 
 ## 相关条目
 
-- [匹诺康尼](/locations/penacony) · [黄金的时刻](/locations/golden-hour) · [流梦礁](/locations/dreamflux-reef)
+- [匹诺康尼](/locations/penacony) • [黄金的时刻](/locations/golden-hour) • [流梦礁](/locations/dreamflux-reef)
 - [流萤](/characters/firefly)

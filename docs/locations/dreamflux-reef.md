@@ -49,5 +49,5 @@ navbox:
 
 ## 相关条目
 
-- [匹诺康尼](/locations/penacony) · [筑梦边境](/locations/dreams-edge) · [白日梦酒店](/locations/dreamjolt-hotel)
-- [流萤](/characters/firefly) · [知更鸟](/characters/robin) · [加拉赫](/characters/gallagher)
+- [匹诺康尼](/locations/penacony) • [筑梦边境](/locations/dreams-edge) • [白日梦酒店](/locations/dreamjolt-hotel)
+- [流萤](/characters/firefly) • [知更鸟](/characters/robin) • [加拉赫](/characters/gallagher)

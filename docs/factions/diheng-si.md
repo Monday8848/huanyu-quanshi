@@ -45,5 +45,5 @@ tags:
 
 ## 相关条目
 
-- [仙舟联盟](/factions/xianzhou-alliance) · [天舶司](/factions/sky-faring-commission) · [太卜司](/factions/taibu-si) · [十王司](/factions/ten-lords-commission)
+- [仙舟联盟](/factions/xianzhou-alliance) • [天舶司](/factions/sky-faring-commission) • [太卜司](/factions/taibu-si) • [十王司](/factions/ten-lords-commission)
 - [长乐天](/locations/changle-tian)

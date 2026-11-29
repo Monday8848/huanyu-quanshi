@@ -55,6 +55,6 @@ tags:
 
 ## 相关条目
 
-- [丰饶之民](/factions/denizens-of-abundance) · [求药使](/factions/medicine-seekers) · [十王司](/factions/ten-lords-commission) · [丹鼎司](/factions/danding-si)
-- [丹鼎司（地点）](/locations/alchemy-commission) · [幻胧之乱](/events/luofu-phantylia)
+- [丰饶之民](/factions/denizens-of-abundance) • [求药使](/factions/medicine-seekers) • [十王司](/factions/ten-lords-commission) • [丹鼎司](/factions/danding-si)
+- [丹鼎司（地点）](/locations/alchemy-commission) • [幻胧之乱](/events/luofu-phantylia)
 - [药师](/concepts/aeon-yaoshi)

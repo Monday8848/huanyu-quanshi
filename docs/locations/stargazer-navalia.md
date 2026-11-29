@@ -47,5 +47,5 @@ navbox:
 
 ## 相关条目
 
-- [罗浮](/locations/luofu) · [星槎海中枢](/locations/starskiff-haven) · [流云渡](/locations/cloudford)
-- [驭空](/characters/yukong) · 天舶司
+- [罗浮](/locations/luofu) • [星槎海中枢](/locations/starskiff-haven) • [流云渡](/locations/cloudford)
+- [驭空](/characters/yukong) • 天舶司

@@ -51,4 +51,4 @@ navbox:
 
 ## 相关条目
 
-- [仙舟联盟](/factions/xianzhou-alliance) · [飞霄](/characters/feixiao) · [明霄竞武试锋芒](/events/mingxiao-tournament)
+- [仙舟联盟](/factions/xianzhou-alliance) • [飞霄](/characters/feixiao) • [明霄竞武试锋芒](/events/mingxiao-tournament)

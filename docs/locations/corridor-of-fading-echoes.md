@@ -24,7 +24,7 @@ navbox:
 | 项目 | 内容 |
 |------|------|
 | 类型 | 旧要塞遗址 |
-| 所属 | 雅利洛-Ⅵ · 贝洛伯格 |
+| 所属 | 雅利洛-Ⅵ • 贝洛伯格 |
 | 现状 | 裂界深度侵蚀，结构破碎 |
 | 关联人物 | 佩拉、老巴拉金（佩拉祖先） |
 | 关联事件 | [星际决胜庆典](/events/星际决胜庆典) |
@@ -47,5 +47,5 @@ navbox:
 
 ## 相关条目
 
-- [贝洛伯格](/locations/belobog) · [边缘通路](/locations/backwater-pass)
-- [永冬岭](/locations/everwinter-hill) · [铁卫禁区](/locations/silvermane-restricted-zone)
+- [贝洛伯格](/locations/belobog) • [边缘通路](/locations/backwater-pass)
+- [永冬岭](/locations/everwinter-hill) • [铁卫禁区](/locations/silvermane-restricted-zone)

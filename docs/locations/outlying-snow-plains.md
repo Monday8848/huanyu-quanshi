@@ -24,7 +24,7 @@ navbox:
 | 项目 | 内容 |
 |------|------|
 | 类型 | 雪原（城外区域） |
-| 所属 | 雅利洛-Ⅵ · 贝洛伯格 |
+| 所属 | 雅利洛-Ⅵ • 贝洛伯格 |
 | 入口 | 贝洛伯格行政区近郊 |
 | 主要威胁 | 裂界生物、游荡怪物 |
 | 关联事件 | [比雪原更遥远](/events/比雪原更遥远) |
@@ -43,5 +43,5 @@ navbox:
 
 ## 相关条目
 
-- [贝洛伯格](/locations/belobog) · [行政区](/locations/administrative-district)
-- [边缘通路](/locations/backwater-pass) · [永冬岭](/locations/everwinter-hill)
+- [贝洛伯格](/locations/belobog) • [行政区](/locations/administrative-district)
+- [边缘通路](/locations/backwater-pass) • [永冬岭](/locations/everwinter-hill)

@@ -25,7 +25,7 @@ navbox:
 |------|------|
 | 类型 | 卜算机构 |
 | 所属 | 仙舟「罗浮」 |
-| 长官 | 太卜·符玄 |
+| 长官 | 太卜•符玄 |
 | 主要设施 | 议事处、书库、卜测台 |
 | 关联事件 | [乘槎驭风仙窟游](/events/luofu-arrival)、[陌生女人的来信](/events/陌生女人的来信) |
 
@@ -43,5 +43,5 @@ navbox:
 
 ## 相关条目
 
-- [罗浮](/locations/luofu) · [丹鼎司](/locations/alchemy-commission) · [长乐天](/locations/changle-tian)
-- [符玄](/characters/fu-xuan) · [青雀](/characters/qingque)
+- [罗浮](/locations/luofu) • [丹鼎司](/locations/alchemy-commission) • [长乐天](/locations/changle-tian)
+- [符玄](/characters/fu-xuan) • [青雀](/characters/qingque)

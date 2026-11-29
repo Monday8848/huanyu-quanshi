@@ -24,7 +24,7 @@ navbox:
 | 项目 | 内容 |
 |------|------|
 | 类型 | 荒岭（城外区域） |
-| 所属 | 雅利洛-Ⅵ · 贝洛伯格 |
+| 所属 | 雅利洛-Ⅵ • 贝洛伯格 |
 | 关键设施 | 星核拘束装置 |
 | 关联事件 | [只是孩子](/events/只是孩子) |
 
@@ -44,5 +44,5 @@ navbox:
 
 ## 相关条目
 
-- [贝洛伯格](/locations/belobog) · [城郊雪原](/locations/outlying-snow-plains) · [残响回廊](/locations/corridor-of-fading-echoes)
-- [星核](/items/star-core) · [希露瓦](/characters/serval)
+- [贝洛伯格](/locations/belobog) • [城郊雪原](/locations/outlying-snow-plains) • [残响回廊](/locations/corridor-of-fading-echoes)
+- [星核](/items/star-core) • [希露瓦](/characters/serval)

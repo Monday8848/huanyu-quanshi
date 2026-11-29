@@ -51,4 +51,4 @@ tags:
 
 ## 相关条目
 
-- [博识学会](/factions/intelligentsia-guild) · [天才俱乐部](/factions/genius-society) · [庸与神的冠冕](/events/crown-of-mediocrity)
+- [博识学会](/factions/intelligentsia-guild) • [天才俱乐部](/factions/genius-society) • [庸与神的冠冕](/events/crown-of-mediocrity)

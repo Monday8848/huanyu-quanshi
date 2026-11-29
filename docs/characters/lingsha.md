@@ -53,4 +53,4 @@ navbox:
 
 ## 相关条目
 
-- [持明族](/concepts/vidyadhara) · [幻胧之乱](/events/luofu-phantylia) · [明霄竞武试锋芒](/events/mingxiao-tournament)
+- [持明族](/concepts/vidyadhara) • [幻胧之乱](/events/luofu-phantylia) • [明霄竞武试锋芒](/events/mingxiao-tournament)

@@ -43,8 +43,8 @@ tags:
 
 ## 无忍义之战
 
-在折纸大学的校庆风波中，她与列车组并肩——面对借职权欺压学生的「蕉师」们，她不吝出手，一路杀到与原始博士的「无忍义之战」。参见 [蕉恶非道·无忍义之战](/events/banana-war)。
+在折纸大学的校庆风波中，她与列车组并肩——面对借职权欺压学生的「蕉师」们，她不吝出手，一路杀到与原始博士的「无忍义之战」。参见 [蕉恶非道•无忍义之战](/events/banana-war)。
 
 ## 相关条目
 
-- [巡海游侠](/factions/galaxy-rangers) · [蕉恶非道·无忍义之战](/events/banana-war) · [匹诺康尼](/locations/penacony)
+- [巡海游侠](/factions/galaxy-rangers) • [蕉恶非道•无忍义之战](/events/banana-war) • [匹诺康尼](/locations/penacony)

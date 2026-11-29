@@ -24,7 +24,7 @@ navbox:
 | 项目 | 内容 |
 |------|------|
 | 类型 | 聚落（下层区中心） |
-| 所属 | 雅利洛-Ⅵ · 贝洛伯格 |
+| 所属 | 雅利洛-Ⅵ • 贝洛伯格 |
 | 主要设施 | 地底商店、小吃摊、诊所（娜塔莎） |
 | 常驻势力 | 地火 |
 | 关联事件 | [小虎克的宝贝](/events/小虎克的宝贝)、[拳台即戏台](/events/拳台即戏台) |
@@ -47,5 +47,5 @@ navbox:
 
 ## 相关条目
 
-- [贝洛伯格](/locations/belobog) · [大矿区](/locations/great-mine) · [铆钉镇](/locations/rivet-town) · [机械聚落](/locations/robot-settlement)
-- [地火](/factions/wildfire) · [娜塔莎](/characters/natasha)
+- [贝洛伯格](/locations/belobog) • [大矿区](/locations/great-mine) • [铆钉镇](/locations/rivet-town) • [机械聚落](/locations/robot-settlement)
+- [地火](/factions/wildfire) • [娜塔莎](/characters/natasha)

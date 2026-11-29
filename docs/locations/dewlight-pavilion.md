@@ -23,7 +23,7 @@ navbox:
 
 | 项目 | 内容 |
 |------|------|
-| 类型 | 官邸 · 办公地 |
+| 类型 | 官邸 • 办公地 |
 | 所属 | 匹诺康尼（家族） |
 | 使用者 | 星期日、家族管理层 |
 | 特征 | 十二梦境中最寂静的一个、梦境沙盘 |
@@ -49,5 +49,5 @@ navbox:
 
 ## 相关条目
 
-- [匹诺康尼](/locations/penacony) · [黄金的时刻](/locations/golden-hour) · [匹诺康尼大剧院](/locations/penacony-grand-theater)
-- [星期日](/characters/sunday) · [砂金](/characters/aventurine) · [家族](/factions/family)
+- [匹诺康尼](/locations/penacony) • [黄金的时刻](/locations/golden-hour) • [匹诺康尼大剧院](/locations/penacony-grand-theater)
+- [星期日](/characters/sunday) • [砂金](/characters/aventurine) • [家族](/factions/family)

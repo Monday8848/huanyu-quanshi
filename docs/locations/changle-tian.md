@@ -23,7 +23,7 @@ navbox:
 
 | 项目 | 内容 |
 |------|------|
-| 类型 | 居住 · 商业洞天 |
+| 类型 | 居住 • 商业洞天 |
 | 所属 | 仙舟「罗浮」 |
 | 管理 | 地衡司总务府 |
 | 特征 | 十万只物流机巧鸟、关口航路 |
@@ -45,5 +45,5 @@ navbox:
 
 ## 相关条目
 
-- [罗浮](/locations/luofu) · [太卜司](/locations/divination-commission) · [金人巷](/locations/aurum-alley)
-- [符玄](/characters/fu-xuan) · [景元](/characters/jing-yuan)
+- [罗浮](/locations/luofu) • [太卜司](/locations/divination-commission) • [金人巷](/locations/aurum-alley)
+- [符玄](/characters/fu-xuan) • [景元](/characters/jing-yuan)

@@ -55,6 +55,6 @@ tags:
 
 ## 相关条目
 
-- [仙舟联盟](/factions/xianzhou-alliance) · [云骑军](/factions/cloud-knights) · [十王司](/factions/ten-lords-commission) · [丹鼎司](/factions/danding-si) · [太卜司](/factions/taibu-si)
-- [星槎海中枢](/locations/starskiff-haven) · [流云渡](/locations/cloudford) · [迴星港](/locations/stargazer-navalia)
-- [驭空](/characters/yukong) · [停云](/characters/tingyun)
+- [仙舟联盟](/factions/xianzhou-alliance) • [云骑军](/factions/cloud-knights) • [十王司](/factions/ten-lords-commission) • [丹鼎司](/factions/danding-si) • [太卜司](/factions/taibu-si)
+- [星槎海中枢](/locations/starskiff-haven) • [流云渡](/locations/cloudford) • [迴星港](/locations/stargazer-navalia)
+- [驭空](/characters/yukong) • [停云](/characters/tingyun)

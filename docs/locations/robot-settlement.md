@@ -24,7 +24,7 @@ navbox:
 | 项目 | 内容 |
 |------|------|
 | 类型 | 聚落（下层区） |
-| 所属 | 雅利洛-Ⅵ · 贝洛伯格 |
+| 所属 | 雅利洛-Ⅵ • 贝洛伯格 |
 | 形成原因 | 裂界蔓延，流浪者围绕载人竖井聚居 |
 | 居民 | 流浪者、矿工、机器人 |
 | 关键地点 | 史瓦罗基地、载人竖井 |
@@ -47,5 +47,5 @@ navbox:
 
 ## 相关条目
 
-- [贝洛伯格](/locations/belobog) · [铆钉镇](/locations/rivet-town) · [大矿区](/locations/great-mine) · [磐岩镇](/locations/boulder-town)
-- [克拉拉](/characters/clara) · [史瓦罗](/characters/swarog) · [虎克](/characters/hook)
+- [贝洛伯格](/locations/belobog) • [铆钉镇](/locations/rivet-town) • [大矿区](/locations/great-mine) • [磐岩镇](/locations/boulder-town)
+- [克拉拉](/characters/clara) • [史瓦罗](/characters/swarog) • [虎克](/characters/hook)

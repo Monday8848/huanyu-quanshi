@@ -43,4 +43,4 @@ navbox:
 
 ## 相关条目
 
-- [匹诺康尼](/locations/penacony) · [黄金的时刻](/locations/golden-hour) · [稚子的梦](/locations/childs-dream)
+- [匹诺康尼](/locations/penacony) • [黄金的时刻](/locations/golden-hour) • [稚子的梦](/locations/childs-dream)

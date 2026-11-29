@@ -24,7 +24,7 @@ navbox:
 | 项目 | 内容 |
 |------|------|
 | 类型 | 采掘区（下层区） |
-| 所属 | 雅利洛-Ⅵ · 贝洛伯格 |
+| 所属 | 雅利洛-Ⅵ • 贝洛伯格 |
 | 资源 | 地髓矿脉 |
 | 势力 | 地火（实际控制）、银鬃铁卫（名义管辖） |
 | 关联事件 | [老矿头的宝贝](/events/老矿头的宝贝)、[地城游记](/events/地城游记) |
@@ -47,5 +47,5 @@ navbox:
 
 ## 相关条目
 
-- [贝洛伯格](/locations/belobog) · [磐岩镇](/locations/boulder-town) · [铆钉镇](/locations/rivet-town) · [机械聚落](/locations/robot-settlement)
+- [贝洛伯格](/locations/belobog) • [磐岩镇](/locations/boulder-town) • [铆钉镇](/locations/rivet-town) • [机械聚落](/locations/robot-settlement)
 - [地火](/factions/wildfire)

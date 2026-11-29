@@ -3,7 +3,7 @@ title: 阮•梅
 type: character
 summary: 天才俱乐部#81，生命科学领域专家，模拟宇宙的研发者之一，只研究「生命」的本质
 aliases:
-  - 阮·梅
+  - 阮•梅
   - 阮梅
 tags:
   faction:

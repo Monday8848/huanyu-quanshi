@@ -47,5 +47,5 @@ navbox:
 
 ## 相关条目
 
-- [匹诺康尼](/locations/penacony) · [朝露公馆](/locations/dewlight-pavilion) · [黄金的时刻](/locations/golden-hour)
-- [星期日](/characters/sunday) · [知更鸟](/characters/robin) · [家族](/factions/family)
+- [匹诺康尼](/locations/penacony) • [朝露公馆](/locations/dewlight-pavilion) • [黄金的时刻](/locations/golden-hour)
+- [星期日](/characters/sunday) • [知更鸟](/characters/robin) • [家族](/factions/family)

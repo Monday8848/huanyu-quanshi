@@ -58,4 +58,4 @@ tags:
 
 ## 相关条目
 
-- [仙舟联盟](/factions/xianzhou-alliance) · [云骑军](/factions/cloud-knights) · [幻胧之乱](/events/luofu-phantylia)
+- [仙舟联盟](/factions/xianzhou-alliance) • [云骑军](/factions/cloud-knights) • [幻胧之乱](/events/luofu-phantylia)

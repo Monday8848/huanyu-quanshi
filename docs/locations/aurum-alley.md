@@ -47,5 +47,5 @@ navbox:
 
 ## 相关条目
 
-- [罗浮](/locations/luofu) · [星槎海中枢](/locations/starskiff-haven) · [长乐天](/locations/changle-tian)
+- [罗浮](/locations/luofu) • [星槎海中枢](/locations/starskiff-haven) • [长乐天](/locations/changle-tian)
 - [星际和平公司](/factions/ipc)

@@ -47,5 +47,5 @@ navbox:
 
 ## 相关条目
 
-- [匹诺康尼](/locations/penacony) · [筑梦边境](/locations/dreams-edge) · [流梦礁](/locations/dreamflux-reef)
+- [匹诺康尼](/locations/penacony) • [筑梦边境](/locations/dreams-edge) • [流梦礁](/locations/dreamflux-reef)
 - [流萤](/characters/firefly)

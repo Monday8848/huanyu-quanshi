@@ -48,5 +48,5 @@ navbox:
 ## 相关条目
 
 - [黑塔空间站](/locations/herta-space-station)
-- [主控舱段](/locations/master-control-zone) · [基座舱段](/locations/base-zone) · [收容舱段](/locations/storage-zone) · [支援舱段](/locations/supply-zone)
-- [阮•梅](/characters/ruan-mei) · [艾丝妲](/characters/asta)
+- [主控舱段](/locations/master-control-zone) • [基座舱段](/locations/base-zone) • [收容舱段](/locations/storage-zone) • [支援舱段](/locations/supply-zone)
+- [阮•梅](/characters/ruan-mei) • [艾丝妲](/characters/asta)

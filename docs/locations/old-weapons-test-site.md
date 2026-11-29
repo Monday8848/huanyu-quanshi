@@ -24,7 +24,7 @@ navbox:
 | 项目 | 内容 |
 |------|------|
 | 类型 | 试验场（改造后为赛事场馆） |
-| 所属 | 雅利洛-Ⅵ · 贝洛伯格 |
+| 所属 | 雅利洛-Ⅵ • 贝洛伯格 |
 | 改造方 | 星际和平公司（托帕主持） |
 | 用途 | 卡牌游戏对战庆典 |
 | 关联事件 | [星际决胜庆典](/events/星际决胜庆典) |
@@ -43,5 +43,5 @@ navbox:
 
 ## 相关条目
 
-- [贝洛伯格](/locations/belobog) · [铁卫禁区](/locations/silvermane-restricted-zone)
-- [星际和平公司](/factions/ipc) · [托帕](/characters/topaz)
+- [贝洛伯格](/locations/belobog) • [铁卫禁区](/locations/silvermane-restricted-zone)
+- [星际和平公司](/factions/ipc) • [托帕](/characters/topaz)

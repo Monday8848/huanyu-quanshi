@@ -3,7 +3,7 @@ title: 美梦与圣杯
 type: event
 summary: 3.4 匹诺康尼续闻：万能许愿机沦为综艺筹码，匹诺康尼往昔英雄应召而来，开拓者与来自另一个时代的从者缔约
 aliases:
-  - 命运·梦国之夜
+  - 命运•梦国之夜
 tags:
   faction:
     - 星穹列车
@@ -44,4 +44,4 @@ tags:
 
 ## 相关条目
 
-- [翁法罗斯逐火之旅](/events/amphoreus-flame-chase) · [匹诺康尼](/locations/penacony)
+- [翁法罗斯逐火之旅](/events/amphoreus-flame-chase) • [匹诺康尼](/locations/penacony)

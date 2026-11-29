@@ -49,5 +49,5 @@ navbox:
 
 ## 相关条目
 
-- [匹诺康尼](/locations/penacony) · [朝露公馆](/locations/dewlight-pavilion) · [筑梦边境](/locations/dreams-edge)
-- [白日梦酒店](/locations/dreamjolt-hotel) · [流梦礁](/locations/dreamflux-reef)
+- [匹诺康尼](/locations/penacony) • [朝露公馆](/locations/dewlight-pavilion) • [筑梦边境](/locations/dreams-edge)
+- [白日梦酒店](/locations/dreamjolt-hotel) • [流梦礁](/locations/dreamflux-reef)

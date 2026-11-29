@@ -24,7 +24,7 @@ navbox:
 | 项目 | 内容 |
 |------|------|
 | 类型 | 街区（上层区外缘） |
-| 所属 | 雅利洛-Ⅵ · 贝洛伯格 |
+| 所属 | 雅利洛-Ⅵ • 贝洛伯格 |
 | 特征 | 裂界侵蚀带、露天咖啡馆 |
 | 风险 | 裂界生物出没，部分巷子已封锁 |
 | 关联书籍 | 《冒险鼹鼠队》 |
@@ -43,5 +43,5 @@ navbox:
 
 ## 相关条目
 
-- [贝洛伯格](/locations/belobog) · [行政区](/locations/administrative-district)
-- [城郊雪原](/locations/outlying-snow-plains) · [残响回廊](/locations/corridor-of-fading-echoes)
+- [贝洛伯格](/locations/belobog) • [行政区](/locations/administrative-district)
+- [城郊雪原](/locations/outlying-snow-plains) • [残响回廊](/locations/corridor-of-fading-echoes)

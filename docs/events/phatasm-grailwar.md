@@ -44,4 +44,4 @@ tags:
 
 ## 相关条目
 
-- [二相乐园](/locations/two-phase-paradise) · [新一届幻月游戏](/events/moon-hunt-4x) · [归寂之战](/events/gui-ji-war)
+- [二相乐园](/locations/two-phase-paradise) • [新一届幻月游戏](/events/moon-hunt-4x) • [归寂之战](/events/gui-ji-war)

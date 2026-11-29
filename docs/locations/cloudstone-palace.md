@@ -23,8 +23,8 @@ navbox:
 
 | 项目 | 内容 |
 |------|------|
-| 类型 | 浴场 · 公共设施 |
-| 所属 | 翁法罗斯 · 奥赫玛 |
+| 类型 | 浴场 • 公共设施 |
+| 所属 | 翁法罗斯 • 奥赫玛 |
 | 建立者 | 传说为法吉娜所赐 |
 | 管理 | 戍卫队（治安）、法庭（审判） |
 | 关联事件 | [我曾在阿卡迪亚](/events/我曾在阿卡迪亚) |
@@ -49,5 +49,5 @@ navbox:
 
 ## 相关条目
 
-- [奥赫玛](/locations/okhema) · [翁法罗斯](/locations/amphoreus)
-- [法吉娜](/concepts/fagina) · [泰坦](/concepts/titans)
+- [奥赫玛](/locations/okhema) • [翁法罗斯](/locations/amphoreus)
+- [法吉娜](/concepts/fagina) • [泰坦](/concepts/titans)

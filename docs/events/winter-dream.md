@@ -36,4 +36,4 @@ tags:
 
 ## 相关条目
 
-- [雅利洛寒冬](/events/jarilo-winter) · [贝洛伯格](/locations/belobog) · [布洛妮娅](/characters/bronya)
+- [雅利洛寒冬](/events/jarilo-winter) • [贝洛伯格](/locations/belobog) • [布洛妮娅](/characters/bronya)

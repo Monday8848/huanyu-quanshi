@@ -5,7 +5,7 @@ pageClass: home-page
 
 <div class="hq-hero">
 <div class="hq-hero-inner">
-<p class="hq-kicker">崩坏：星穹铁道 · 设定百科</p>
+<p class="hq-kicker">崩坏：星穹铁道 • 设定百科</p>
 <h1 class="hq-title">寰宇<span class="accent">百科</span></h1>
 <p class="hq-sub">官方记载为骨，玩家推测为血。<br />一个词一条，按类归位，随时可查。</p>
 <div class="hq-actions">
@@ -31,7 +31,7 @@ pageClass: home-page
 <circle cx="300" cy="310" r="2" fill="#6B7F9E"/>
 </svg>
 <div class="hq-hero-sticker">
-<HqEmoji name="hyacine-happy" :size="132" :rotate="6" alt="风堇 · 官方表情" />
+<HqEmoji name="hyacine-happy" :size="132" :rotate="6" alt="风堇 • 官方表情" />
 </div>
 </div>
 
@@ -92,7 +92,7 @@ pageClass: home-page
 
 **一、官方记载是基准。** 游戏内文本（主线对话、书籍、角色故事、光锥与遗器文案、地图标记、短信）、官方 PV 与前瞻直播、官方公告访谈，才算「明确公布」。拆包数据、内鬼爆料、玩家 wiki 不进正文。
 
-**二、推测混写，但会声明。** 玩家基于文本矛盾做出的合理推断直接写进正文；每个条目末尾统一声明「本文含玩家推测」。没有依据的猜测不收。
+**二、推测混写，但会声明。** 玩家基于文本矛盾做出的合理推断直接写进正文，并在该处标明「推测」或「未见官方确认」；没有依据的猜测不收。
 
 **三、版本冲突并列。** 官方在不同版本说法不一，两种都写出来注明，不替官方圆场。
 

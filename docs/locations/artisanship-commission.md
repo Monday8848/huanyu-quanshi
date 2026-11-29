@@ -45,5 +45,5 @@ navbox:
 
 ## 相关条目
 
-- [罗浮](/locations/luofu) · [丹鼎司](/locations/alchemy-commission) · [迴星港](/locations/stargazer-navalia)
+- [罗浮](/locations/luofu) • [丹鼎司](/locations/alchemy-commission) • [迴星港](/locations/stargazer-navalia)
 - [十王司](/factions/ten-lords-commission)

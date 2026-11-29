@@ -55,4 +55,4 @@ navbox:
 
 ## 相关条目
 
-- [仙舟联盟](/factions/xianzhou-alliance) · [乘槎驭风仙窟游](/events/luofu-arrival) · [仙舟「罗浮」](/locations/luofu)
+- [仙舟联盟](/factions/xianzhou-alliance) • [乘槎驭风仙窟游](/events/luofu-arrival) • [仙舟「罗浮」](/locations/luofu)

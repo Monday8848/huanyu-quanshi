@@ -49,5 +49,5 @@ navbox:
 
 ## 相关条目
 
-- [罗浮](/locations/luofu) · [丹鼎司](/locations/alchemy-commission) · [幽囚狱](/locations/abbey-of-the-ten-lords)
-- [岁阳](/concepts/heliobus) · [十王司](/factions/ten-lords-commission)
+- [罗浮](/locations/luofu) • [丹鼎司](/locations/alchemy-commission) • [幽囚狱](/locations/abbey-of-the-ten-lords)
+- [岁阳](/concepts/heliobus) • [十王司](/factions/ten-lords-commission)

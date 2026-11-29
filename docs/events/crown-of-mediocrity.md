@@ -47,4 +47,4 @@ tags:
 
 ## 相关条目
 
-- [天才俱乐部](/factions/genius-society) · [空间站「黑塔」](/locations/herta-space-station) · [黑塔](/characters/herta) · 真理医生
+- [天才俱乐部](/factions/genius-society) • [空间站「黑塔」](/locations/herta-space-station) • [黑塔](/characters/herta) • 真理医生

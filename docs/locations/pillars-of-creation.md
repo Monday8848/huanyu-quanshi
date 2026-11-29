@@ -24,7 +24,7 @@ navbox:
 | 项目 | 内容 |
 |------|------|
 | 类型 | 大型工程 |
-| 所属 | 雅利洛-Ⅵ · 贝洛伯格 |
+| 所属 | 雅利洛-Ⅵ • 贝洛伯格 |
 | 别称 | 王座 |
 | 状态 | 施工中，有外部人员驻扎 |
 
@@ -46,4 +46,4 @@ navbox:
 
 ## 相关条目
 
-- [贝洛伯格](/locations/belobog) · [永冬岭](/locations/everwinter-hill)
+- [贝洛伯格](/locations/belobog) • [永冬岭](/locations/everwinter-hill)

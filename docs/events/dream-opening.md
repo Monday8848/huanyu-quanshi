@@ -62,5 +62,5 @@ tags:
 
 ## 相关条目
 
-- [橡木鸣蛀之梦](/events/oak-borer-dream) · [匹诺康尼危机](/events/penacony-crisis)
-- [星核](/items/star-core) · [匹诺康尼](/locations/penacony) · [流萤](/characters/firefly)
+- [橡木鸣蛀之梦](/events/oak-borer-dream) • [匹诺康尼危机](/events/penacony-crisis)
+- [星核](/items/star-core) • [匹诺康尼](/locations/penacony) • [流萤](/characters/firefly)

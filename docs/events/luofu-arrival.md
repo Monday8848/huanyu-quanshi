@@ -67,5 +67,5 @@ tags:
 
 ## 相关条目
 
-- [仙舟联盟](/factions/xianzhou-alliance) · [星核猎手](/factions/stellaron-hunters) · [星核](/items/star-core)
-- [魔阴身](/concepts/mara) · [卡芙卡](/characters/kafka) · [丹恒](/characters/dan-heng)
+- [仙舟联盟](/factions/xianzhou-alliance) • [星核猎手](/factions/stellaron-hunters) • [星核](/items/star-core)
+- [魔阴身](/concepts/mara) • [卡芙卡](/characters/kafka) • [丹恒](/characters/dan-heng)

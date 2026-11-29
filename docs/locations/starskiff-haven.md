@@ -23,7 +23,7 @@ navbox:
 
 | 项目 | 内容 |
 |------|------|
-| 类型 | 商业街区 · 星槎母港 |
+| 类型 | 商业街区 • 星槎母港 |
 | 所属 | 仙舟「罗浮」 |
 | 管理 | 天舶司 |
 | 特征 | 商号密集、昼夜不息、外客聚集 |
@@ -46,5 +46,5 @@ navbox:
 ## 相关条目
 
 - [罗浮](/locations/luofu)
-- [流云渡](/locations/cloudford) · [迴星港](/locations/stargazer-navalia) · [丹鼎司](/locations/alchemy-commission) · [太卜司](/locations/divination-commission)
+- [流云渡](/locations/cloudford) • [迴星港](/locations/stargazer-navalia) • [丹鼎司](/locations/alchemy-commission) • [太卜司](/locations/divination-commission)
 - [天舶司](/factions/sky-faring-commission)

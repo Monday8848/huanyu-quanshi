@@ -24,7 +24,7 @@ navbox:
 | 项目 | 内容 |
 |------|------|
 | 类型 | 废弃工业小镇（下层区） |
-| 所属 | 雅利洛-Ⅵ · 贝洛伯格 |
+| 所属 | 雅利洛-Ⅵ • 贝洛伯格 |
 | 位置 | 磐岩镇北方不远处 |
 | 现状 | 完全废弃，入口封闭管制 |
 | 关联事件 | [难得有情](/events/难得有情)、[无人接听](/events/无人接听) |
@@ -47,5 +47,5 @@ navbox:
 
 ## 相关条目
 
-- [贝洛伯格](/locations/belobog) · [磐岩镇](/locations/boulder-town) · [大矿区](/locations/great-mine) · [机械聚落](/locations/robot-settlement)
-- [希儿](/characters/seele) · [克拉拉](/characters/clara) · [娜塔莎](/characters/natasha)
+- [贝洛伯格](/locations/belobog) • [磐岩镇](/locations/boulder-town) • [大矿区](/locations/great-mine) • [机械聚落](/locations/robot-settlement)
+- [希儿](/characters/seele) • [克拉拉](/characters/clara) • [娜塔莎](/characters/natasha)

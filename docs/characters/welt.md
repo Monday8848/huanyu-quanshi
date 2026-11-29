@@ -4,7 +4,7 @@ type: character
 summary: 星穹列车的前辈，档案种族标注为「人类（前律者）」，以「伊甸之星」改造的手杖操纵重力
 aliases:
   - Welt
-  - 瓦尔特·杨
+  - 瓦尔特•杨
   - 杨叔
 tags:
   faction:

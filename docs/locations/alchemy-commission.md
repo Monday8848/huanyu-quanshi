@@ -47,5 +47,5 @@ navbox:
 
 ## 相关条目
 
-- [罗浮](/locations/luofu) · [太卜司](/locations/divination-commission) · [绥园](/locations/fyxestroll-garden)
-- 药王秘传 · [符玄](/characters/fu-xuan)
+- [罗浮](/locations/luofu) • [太卜司](/locations/divination-commission) • [绥园](/locations/fyxestroll-garden)
+- 药王秘传 • [符玄](/characters/fu-xuan)

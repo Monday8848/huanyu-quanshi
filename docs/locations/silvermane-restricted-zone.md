@@ -24,7 +24,7 @@ navbox:
 | 项目 | 内容 |
 |------|------|
 | 类型 | 军事基地 |
-| 所属 | 雅利洛-Ⅵ · 贝洛伯格 |
+| 所属 | 雅利洛-Ⅵ • 贝洛伯格 |
 | 驻守 | 银鬃铁卫 |
 | 位置 | 通往城郊雪原的必经之地 |
 | 关联事件 | [失控](/events/失控) |
@@ -47,5 +47,5 @@ navbox:
 
 ## 相关条目
 
-- [贝洛伯格](/locations/belobog) · [城郊雪原](/locations/outlying-snow-plains) · [边缘通路](/locations/backwater-pass)
-- [银鬃铁卫](/factions/silvermane-guard) · [佩拉](/characters/pela)
+- [贝洛伯格](/locations/belobog) • [城郊雪原](/locations/outlying-snow-plains) • [边缘通路](/locations/backwater-pass)
+- [银鬃铁卫](/factions/silvermane-guard) • [佩拉](/characters/pela)

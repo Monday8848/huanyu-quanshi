@@ -40,7 +40,7 @@ tags:
 - **第二日**：钱越花越多，规则越理越乱。
 - **第三日**：所有传统消费路径均告失败。
 - **结算日**：胜负揭晓——命运偏要替你紧抓财富不放。
-- **猜赛车挑战·当日**：赛场的最后一注，把钱押给了运气。
+- **猜赛车挑战•当日**：赛场的最后一注，把钱押给了运气。
 
 ### 挑战结束，然后…
 
@@ -48,4 +48,4 @@ tags:
 
 ## 相关条目
 
-- [千星城](/locations/city-of-thousand-stars) · [星际和平公司](/factions/ipc) · [新一届幻月游戏](/events/moon-hunt-4x)
+- [千星城](/locations/city-of-thousand-stars) • [星际和平公司](/factions/ipc) • [新一届幻月游戏](/events/moon-hunt-4x)

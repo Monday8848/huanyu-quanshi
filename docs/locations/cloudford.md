@@ -47,5 +47,5 @@ navbox:
 
 ## 相关条目
 
-- [罗浮](/locations/luofu) · [星槎海中枢](/locations/starskiff-haven) · [迴星港](/locations/stargazer-navalia)
-- [停云](/characters/tingyun) · [丹恒](/characters/dan-heng)
+- [罗浮](/locations/luofu) • [星槎海中枢](/locations/starskiff-haven) • [迴星港](/locations/stargazer-navalia)
+- [停云](/characters/tingyun) • [丹恒](/characters/dan-heng)

@@ -53,5 +53,5 @@ tags:
 
 ## 相关条目
 
-- [匹诺康尼危机](/events/penacony-crisis) · [翁法罗斯逐火之旅](/events/amphoreus-flame-chase)
-- [星期日](/characters/sunday) · [停云](/characters/tingyun) · [匹诺康尼](/locations/penacony)
+- [匹诺康尼危机](/events/penacony-crisis) • [翁法罗斯逐火之旅](/events/amphoreus-flame-chase)
+- [星期日](/characters/sunday) • [停云](/characters/tingyun) • [匹诺康尼](/locations/penacony)

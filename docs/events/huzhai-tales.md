@@ -48,10 +48,10 @@ tags:
 
 （各妖异的具体收服经过详见游戏内对应章节。）
 
-### 终章·狐梦
+### 终章•狐梦
 
 缉妖收官，绥园的妖氛散去。岁阳一一归案，废园的故事以一场「狐梦」收束——志异之笔，写的终究是人。
 
 ## 相关条目
 
-- [十王司](/factions/ninth-bureau) · [岁阳](/concepts/heliobus) · [魔阴身](/concepts/mara) · [仙舟联盟](/factions/xianzhou-alliance)
+- [十王司](/factions/ninth-bureau) • [岁阳](/concepts/heliobus) • [魔阴身](/concepts/mara) • [仙舟联盟](/factions/xianzhou-alliance)

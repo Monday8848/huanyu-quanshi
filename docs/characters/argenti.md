@@ -60,4 +60,4 @@ tags:
 
 ## 相关条目
 
-- [纯美骑士团](/factions/knights-of-beauty) · [伊德莉拉](/concepts/aeon-idrila)
+- [纯美骑士团](/factions/knights-of-beauty) • [伊德莉拉](/concepts/aeon-idrila)
