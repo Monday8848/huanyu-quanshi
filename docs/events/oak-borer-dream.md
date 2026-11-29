@@ -3,7 +3,6 @@ title: 橡木鸣蛀之梦
 type: event
 summary: 3.8 主线：无肉身的梦主将意识化为四条律令，在美梦中再造寰宇蝗灾、企图复生星神太一，星核猎手联手阻截
 aliases:
-  - 记忆是梦的开场白
   - 橡木之梦
 tags:
   faction:

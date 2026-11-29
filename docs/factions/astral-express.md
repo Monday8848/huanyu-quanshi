@@ -3,7 +3,7 @@ title: 星穹列车
 type: faction
 summary: 沿「开拓」旅线巡游银河的列车，搭载无名客探索诸界，如今由姬子重建、帕姆担任列车长
 aliases:
-  - 无名客
+  - Astral Express
 tags:
   faction:
     - 星穹列车

@@ -4,8 +4,6 @@ type: location
 parent: 二相乐园
 parentLabel: 位于
 summary: 二相乐园最繁华的城市，泊地站、绘世学院与鸽川区都在这里
-aliases:
-  - 来古士
 tags:
   faction:
     - 星际和平公司

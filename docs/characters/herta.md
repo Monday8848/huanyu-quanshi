@@ -3,7 +3,6 @@ title: 黑塔
 type: character
 summary: 天才俱乐部#83，空间站「黑塔」的真正主人，以人偶之身远程行走银河的大科学家
 aliases:
-  - 黑塔女士
   - 小黑塔
 tags:
   faction:

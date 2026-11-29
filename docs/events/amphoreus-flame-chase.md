@@ -4,7 +4,6 @@ type: event
 summary: 3.0—3.7 的主线：黄金裔击落泰坦、回收火种，跨越两轮循环与永劫回归，最终覆写铁墓
 aliases:
   - 逐火之旅
-  - 再创世
 tags:
   faction:
     - 黄金裔
