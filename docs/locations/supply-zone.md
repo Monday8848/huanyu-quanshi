@@ -1,7 +1,7 @@
 ---
 title: 支援舱段
 type: location
-summary: 黑塔空间站的检修与后勤区，通往月台，黑塔在此堆放「沾上火星就能掀翻空间站」的实验素材
+summary: 黑塔空间站的检修与后勤区，通往月台，黑塔在此堆放一点火星就能掀翻空间站的实验素材
 aliases:
   - Supply Zone
 parent: 黑塔空间站
