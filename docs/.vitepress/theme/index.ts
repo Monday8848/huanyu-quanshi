@@ -53,7 +53,7 @@ export default {
           warmSearch().catch(() => {})
         }
         const ric = (window as any).requestIdleCallback
-        if (ric) ric(warm, { timeout: 4000 })
+        if (ric) ric(warm, { timeout: 1200 })
         else setTimeout(warm, 3500)
       }
     }

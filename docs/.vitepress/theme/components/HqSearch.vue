@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { ref, watch, nextTick, onMounted, onBeforeUnmount } from 'vue'
-import { search, warmUp, type SearchHit } from '../search-engine'
+import { search, warmUp, isReady, type SearchHit } from '../search-engine'
 
 const SECTION: Record<string, string> = {
   books: '书籍',
@@ -17,6 +17,8 @@ const open = ref(false)
 const query = ref('')
 const results = ref<SearchHit[]>([])
 const selected = ref(0)
+// 索引没就绪时不能直接说「没有找到」——那正是用户以为搜不到的原因
+const loading = ref(false)
 const inputEl = ref<HTMLInputElement>()
 const listEl = ref<HTMLElement>()
 
@@ -59,13 +61,27 @@ watch(query, (value) => {
   const current = ++seq
   if (!value.trim()) {
     results.value = []
+    loading.value = false
     return
   }
+  // 索引没就绪时立刻显示「载入中」，不要先闪一句「没有找到」
+  loading.value = !isReady()
   timer = setTimeout(async () => {
-    const hits = await search(value)
-    if (current !== seq) return
-    results.value = hits
-    selected.value = 0
+    const slow = setTimeout(() => {
+      if (current === seq) loading.value = true
+    }, 200)
+    try {
+      const hits = await search(value)
+      if (current !== seq) return
+      results.value = hits
+      selected.value = 0
+    } catch {
+      if (current !== seq) return
+      results.value = []
+    } finally {
+      clearTimeout(slow)
+      if (current === seq) loading.value = false
+    }
   }, 100)
 })
 
@@ -121,7 +137,14 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onGlobalKey, true))
 
 <template>
   <div class="hq-search">
-    <button class="hq-search-button" type="button" aria-label="搜索" @click="openModal">
+    <button
+      class="hq-search-button"
+      type="button"
+      aria-label="搜索"
+      @click="openModal"
+      @pointerenter="warmUp()"
+      @focus="warmUp()"
+    >
       <svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true">
         <circle cx="8" cy="8" r="5.5" fill="none" stroke="currentColor" stroke-width="1.6" />
         <path d="M12.5 12.5 17 17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
@@ -156,7 +179,8 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onGlobalKey, true))
         </div>
 
         <div v-if="query.trim() && !results.length" class="hq-empty">
-          没有找到「{{ query.trim() }}」
+          <template v-if="loading">正在载入搜索索引…</template>
+          <template v-else>没有找到「{{ query.trim() }}」</template>
         </div>
 
         <ul v-if="results.length" ref="listEl" class="hq-list">

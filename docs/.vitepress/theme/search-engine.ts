@@ -92,6 +92,12 @@ function build(raw: RawIndex): Engine {
 }
 
 let enginePromise: Promise<Engine> | null = null
+let ready = false
+
+/** 索引是否已经建好表；搜索框据此区分「还在载入」和「确实没有结果」 */
+export function isReady(): boolean {
+  return ready
+}
 
 function loadIndex(): Promise<Engine> {
   if (!enginePromise) {
@@ -99,8 +105,14 @@ function loadIndex(): Promise<Engine> {
       const mod: any = await import('@localSearchIndex')
       const r = await mod.default.root()
       const json: string = typeof r === 'string' ? r : (r?.default ?? '')
-      return build(JSON.parse(json) as RawIndex)
-    })()
+      const engine = build(JSON.parse(json) as RawIndex)
+      ready = true
+      return engine
+    })().catch((err) => {
+      // 网络失败时别把 rejected promise 永久缓存，下次打开还能重试
+      enginePromise = null
+      throw err
+    })
   }
   return enginePromise
 }
@@ -147,6 +159,10 @@ export async function search(query: string, limit = 16): Promise<SearchHit[]> {
     // 标题等于查询词的，几乎一定是用户想找的那个词条
     if (lower === needle) score *= 6
     else if (lower.includes(needle)) score *= 2.5
+    // 别名（titles 字段里除去页面标题的部分）完全等于查询词时同样加权，
+    // 否则搜「稽神篇」会被正文里反复提到它的星神词条压过去
+    const aliases = engine.stored[String(id)]?.titles ?? []
+    if (aliases.some((a) => a && a.toLowerCase() === needle)) score *= 4
     // 标题越长越可能是杂项页面
     score /= 1 + Math.max(0, title.length - 6) * 0.04
     return {

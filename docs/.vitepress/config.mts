@@ -87,9 +87,20 @@ const searchRender = (mdSrc: string, env: any, md: any) => {
   }
   let src = mdSrc
   if (aliases.length) {
-    const at = src.search(/^## /m)
-    const aliasBlock = '\n\n' + aliases.join('、') + '\n\n'
-    src = at >= 0 ? src.slice(0, at) + aliasBlock + src.slice(at) : src + aliasBlock
+    // 别名紧跟一级标题，而不是等到第一个二级标题之前。
+    // 索引只截每页开头一小段，别名放在摘要之后就会被截掉，靠后的别名搜不到。
+    const aliasBlock =
+      '\n\n' +
+      aliases.map((a) => '<span class="hq-alias">' + a + '</span>').join('') +
+      '\n\n'
+    const h1 = /^# .+$/m.exec(src)
+    if (h1) {
+      const end = h1.index + h1[0].length
+      src = src.slice(0, end) + aliasBlock + src.slice(end)
+    } else {
+      const at = src.search(/^## /m)
+      src = at >= 0 ? src.slice(0, at) + aliasBlock + src.slice(at) : src + aliasBlock
+    }
   }
   return md.render(src, env)
 }
@@ -98,6 +109,14 @@ const searchRender = (mdSrc: string, env: any, md: any) => {
 // 既拖慢索引加载，也让「搜词条名」散落在各个小节里。
 // 这里改成整页一条；只有内容极长的聚合册（几十本阅读物合成一页）才按二级标题切。
 const searchSplitSections = (file: string, html: string) => {
+  // 别名单独用 span 标出来：正文只截开头一小段，别名不能跟着被截掉，
+  // 否则「实验报告•其三」这类靠后别名就搜不到。
+  const aliasParts: string[] = []
+  html = html.replace(/<span class="hq-alias">([\s\S]*?)<\/span>/g, (_m, t) => {
+    aliasParts.push(String(t).trim())
+    return ''
+  })
+  const aliasList = aliasParts.filter(Boolean)
   const headingRegex = /<h(\d*).*?>(.*?<a.*? href="#.*?".*?>.*?<\/a>)<\/h\1>/gi
   const headingContentRegex = /(.*?)<a.*? href="#(.*?)".*?>.*?<\/a>/i
   // 基本信息是 fixed 表格，进索引只会让「星际和平公司」「3027」这类值挤掉正文
@@ -106,16 +125,22 @@ const searchSplitSections = (file: string, html: string) => {
   const parts = html.split(headingRegex)
   parts.shift()
 
-  const items: { level: number; anchor: string; title: string; text: string }[] = []
+  const items: { level: number; anchor: string; title: string; text: string; prose: boolean }[] = []
   for (let i = 0; i < parts.length; i += 3) {
     const level = parseInt(parts[i], 10) - 1
     const heading = parts[i + 1]
     const m = headingContentRegex.exec(heading)
     const title = (m?.[1] ?? '').replace(/<[^>]*>/g, '').trim()
     const anchor = m?.[2] ?? ''
-    const text = (parts[i + 2] ?? '').replace(/<[^>]*>/g, '')
-    if (!title || !text || skip.test(title)) continue
-    items.push({ level, anchor, title, text })
+    // 词条开头常是一段游戏内引文，占满索引额度却很少被拿来搜；
+    // 优先索引引文之后的正文，只有整节几乎全是引文时才退回引文本身。
+    const raw = parts[i + 2] ?? ''
+    const prose = raw.replace(/<blockquote[\s\S]*?<\/blockquote>/gi, '').replace(/<[^>]*>/g, '')
+    const quoted = raw.replace(/<[^>]*>/g, '')
+    const hasProse = prose.trim().length >= 24
+    const text = hasProse ? prose : quoted
+    if (!title || skip.test(title)) continue
+    items.push({ level, anchor, title, text, prose: hasProse })
   }
   if (!items.length) return []
 
@@ -124,11 +149,21 @@ const searchSplitSections = (file: string, html: string) => {
 
   // 常规页面：整页一条，命中即进词条
   if (total <= 24000) {
-    let text = items.map((s) => s.text).join('\n')
-    // 书籍正文只是附带命中，字数压到最低；词条页才是检索主体
-    const limit = isBook ? 150 : 320
-    if (text.length > limit) text = text.slice(0, limit)
-    return [{ anchor: '', titles: [pageTitle || items[0].title], text }]
+    // 引文页常常整段都是 blockquote，若把引文也算进额度，正文会被挤掉；
+    // 有正文的页面就只用正文，整页都是引文时才退回引文。
+    const source = items.some((s) => s.prose) ? items.filter((s) => s.prose) : items
+    let body = source.map((s) => s.text).join('\n').trim()
+    // 索引体积直接决定搜索框要等多久：2.8 MB 的索引在桌面端解析就要 1 秒，
+    // 手机上打开搜索会卡好几秒。这里只留每页开头一段（标题、别名、摘要、导语），
+    // 足够按词条名与关键名词命中；书籍只留完整别名，不再索引正文。
+    if (isBook) body = ''
+    else {
+      const limit = file.includes('/items/') ? 72 : 120
+      if (body.length > limit) body = body.slice(0, limit)
+    }
+    // 别名放进 titles 字段（检索权重 4），比混在正文里（权重 1）更容易命中：
+    // 搜「毁灭」时纳努克不该被绝灭大君压下去。
+    return [{ anchor: '', titles: [...aliasList, pageTitle || items[0].title], text: body }]
   }
 
   // 长聚合册：按二级及以上的标题分节，节内只留开头
@@ -136,11 +171,12 @@ const searchSplitSections = (file: string, html: string) => {
   const parents: string[] = []
   for (const it of items) {
     if (it.level > 1) continue
-    const titles = it.level === 0 ? [it.title] : [pageTitle, it.title].filter(Boolean)
+    const titles =
+      it.level === 0 ? [...aliasList, it.title] : [pageTitle, it.title].filter(Boolean)
     parents.length = 0
     parents.push(...titles)
     let text = it.text
-    if (text.length > 300) text = text.slice(0, 300)
+    if (text.length > 120) text = text.slice(0, 120)
     sections.push({ anchor: it.level === 0 ? '' : it.anchor, titles, text })
   }
   return sections
