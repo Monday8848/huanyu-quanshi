@@ -1,8 +1,11 @@
 import { defineConfig } from 'vitepress'
 import fs from 'node:fs'
+import path from 'node:path'
+import { fileURLToPath } from 'node:url'
 import { autoLinkPlugin } from './plugins/auto-link'
 
 const base = process.env.DOCS_BASE || '/'
+const here = path.dirname(fileURLToPath(import.meta.url))
 
 /* ---------- 站内搜索 ----------
  *
@@ -365,12 +368,97 @@ function buildSidebar() {
   return sidebar
 }
 
+/* ---------- 书籍全文索引 ----------
+ * 主索引只收标题、别名与正文开头，书籍正文完全不进——否则索引 2.8 MB，
+ * 手机上打开搜索要卡好几秒。代价是书里某句原文搜不到。
+ * 这里另生成一份只含书籍正文的 search-books.json，用户明确点「搜索书籍原文」
+ * 时才下载（约 1.1 MB），首屏与主搜索都不受影响。
+ */
+function bookFulltext() {
+  let payload = ''
+
+  const pickTitle = (fm: string, fallback: string) => {
+    const lines = fm.split(/\r?\n/)
+    for (let i = 0; i < lines.length; i++) {
+      if (!/^title:/.test(lines[i])) continue
+      let value = lines[i].slice(6).trim()
+      // 折叠块写法：title: >- 换行再写值
+      if (!value || /^[>|]-?$/.test(value)) {
+        for (let j = i + 1; j < lines.length; j++) {
+          const next = lines[j].trim()
+          if (next) {
+            value = next
+            break
+          }
+        }
+      }
+      value = value.replace(/^['"]|['"]$/g, '').trim()
+      if (value) return value
+    }
+    return fallback
+  }
+
+  // 正文里的 Markdown 标记不能带进索引，否则搜「星神论」会连带搜到链接语法
+  const plain = (line: string) =>
+    line
+      .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
+      .replace(/\*\*?([^*]+)\*\*?/g, '$1')
+      .replace(/`([^`]+)`/g, '$1')
+      .replace(/<[^>]*>/g, '')
+
+  const build = () => {
+    const dir = path.join(here, '..', 'books')
+    const rows: [string, string, string][] = []
+    for (const name of fs.readdirSync(dir).sort()) {
+      if (!name.endsWith('.md') || name === 'index.md') continue
+      const src = fs.readFileSync(path.join(dir, name), 'utf-8')
+      const slug = name.slice(0, -3)
+      const fm = /^---\r?\n([\s\S]*?)\r?\n---/.exec(src)
+      const title = pickTitle(fm?.[1] ?? '', slug)
+      const body = fm ? src.slice(fm[0].length) : src
+      const lines: string[] = []
+      for (const raw of body.split(/\r?\n/)) {
+        const line = raw.trim()
+        if (!line) continue
+        // 表格、标题、容器、注释都不是原文
+        if (line.startsWith('|') || line.startsWith('#') || line.startsWith(':::') || line.startsWith('<!--')) continue
+        if (/版权归米哈游|本站仅作学习研究/.test(line)) continue
+        const text = plain(line.replace(/^>\s?/, '')).trim()
+        if (text) lines.push(text)
+      }
+      const text = lines.join('\n')
+      if (text) rows.push([slug, title, text])
+    }
+    return JSON.stringify({ v: 1, books: rows })
+  }
+
+  return {
+    name: 'hq-book-fulltext',
+    buildStart() {
+      payload = build()
+    },
+    generateBundle(this: any) {
+      this.emitFile({ type: 'asset', fileName: 'search-books.json', source: payload })
+    },
+    configureServer(server: any) {
+      server.middlewares.use((req: any, res: any, next: any) => {
+        const url = String(req.url || '').split('?')[0]
+        if (!url.endsWith('/search-books.json')) return next()
+        if (!payload) payload = build()
+        res.setHeader('Content-Type', 'application/json; charset=utf-8')
+        res.end(payload)
+      })
+    }
+  }
+}
+
 export default defineConfig({
   lang: 'zh-CN',
   title: '寰宇百科',
   titleTemplate: ':title · 星穹铁道设定百科',
   description: '《崩坏：星穹铁道》设定百科：官方记载为基准，玩家推测为补充',
   base,
+  vite: { plugins: [bookFulltext()] },
   cleanUrls: true,
   lastUpdated: true,
   appearance: 'dark',

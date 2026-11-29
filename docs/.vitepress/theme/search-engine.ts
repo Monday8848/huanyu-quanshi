@@ -177,3 +177,106 @@ export async function search(query: string, limit = 16): Promise<SearchHit[]> {
   hitsOut.sort((a, b) => b.score - a.score || a.title.length - b.title.length)
   return hitsOut.slice(0, limit)
 }
+
+/* ---------- 书籍全文（按需下载） ----------
+ * 主索引里书籍只有标题和别名，正文不在里面，书里某句原文搜不到。
+ * 这份索引单独生成、单独下载，只有用户明确点「搜索书籍原文」才会拉，
+ * 首屏体积与主搜索速度都不受影响。
+ */
+
+interface BookRow {
+  slug: string
+  title: string
+  text: string
+  lower: string
+}
+
+let booksPromise: Promise<BookRow[]> | null = null
+let booksReady = false
+
+/** 全文索引是否已经取回；UI 据此决定按钮文案 */
+export function booksLoaded(): boolean {
+  return booksReady
+}
+
+export function loadBooks(): Promise<BookRow[]> {
+  if (!booksPromise) {
+    booksPromise = fetch(`${BASE}search-books.json`)
+      .then((r) => {
+        if (!r.ok) throw new Error('HTTP ' + r.status)
+        return r.json()
+      })
+      .then((d: any) =>
+        (d.books as [string, string, string][]).map(([slug, title, text]) => ({
+          slug,
+          title,
+          text,
+          lower: text.toLowerCase()
+        }))
+      )
+      .then((rows) => {
+        booksReady = true
+        return rows
+      })
+      .catch((err) => {
+        // 失败不要把 rejected promise 永久缓存，用户点重试还能再拉
+        booksPromise = null
+        throw err
+      })
+  }
+  return booksPromise
+}
+
+export interface BookHit {
+  id: string
+  title: string
+  snippet: string
+  hits: number
+}
+
+/** 在书籍正文里找原句；多词按「空格」分开，要求全部出现 */
+export async function searchBooks(query: string, limit = 12): Promise<BookHit[]> {
+  const terms = query
+    .toLowerCase()
+    .split(/\s+/)
+    .map((t) => t.trim())
+    .filter(Boolean)
+  if (!terms.length) return []
+
+  const books = await loadBooks()
+  const out: BookHit[] = []
+
+  for (const book of books) {
+    let first = -1
+    let count = 0
+    let ok = true
+    for (const term of terms) {
+      const at = book.lower.indexOf(term)
+      if (at < 0) {
+        ok = false
+        break
+      }
+      if (first < 0 || at < first) first = at
+      let from = 0
+      while (count < 500) {
+        const next = book.lower.indexOf(term, from)
+        if (next < 0) break
+        count++
+        from = next + term.length
+      }
+    }
+    if (!ok || first < 0) continue
+
+    const start = Math.max(0, first - 26)
+    const end = Math.min(book.text.length, first + 84)
+    const snippet =
+      (start > 0 ? '…' : '') +
+      book.text.slice(start, end).replace(/\s*\n\s*/g, ' ') +
+      (end < book.text.length ? '…' : '')
+
+    out.push({ id: `${BASE}books/${book.slug}`, title: book.title, snippet, hits: count })
+  }
+
+  out.sort((a, b) => b.hits - a.hits || a.title.length - b.title.length || a.title.localeCompare(b.title, 'zh'))
+  return out.slice(0, limit)
+}

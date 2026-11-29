@@ -31,7 +31,7 @@ export default {
     })
   },
 
-  enhanceApp({ app }) {
+  enhanceApp({ app, router }) {
     app.component('EntryList', EntryList)
     app.component('EntryGroups', EntryGroups)
     app.component('EntryCount', EntryCount)
@@ -56,6 +56,24 @@ export default {
         if (ric) ric(warm, { timeout: 1200 })
         else setTimeout(warm, 3500)
       }
+
+      // 从「书籍原文」的检索结果点进来时会带 ?hl=原句：
+      // 落地后选中第一个匹配，省去用户在一屏原文里自己找。
+      // window.find 不是标准 API，但 Chromium、Safari、Firefox 都实现了；
+      // 不支持就只是不选中，页面照常打开。
+      const focusTerm = () => {
+        const term = new URLSearchParams(window.location.search).get('hl')
+        if (!term) return
+        setTimeout(() => {
+          try {
+            ;(window as any).find(term, false, false, true)
+          } catch {
+            /* 忽略 */
+          }
+        }, 400)
+      }
+      router.onAfterRouteChanged = focusTerm
+      focusTerm()
     }
   }
 } satisfies Theme
