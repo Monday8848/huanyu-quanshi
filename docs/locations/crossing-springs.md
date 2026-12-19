@@ -90,3 +90,8 @@ navbox:
 - [幻造种](/concepts/phantom-species)
 - [愿力](/concepts/wish-power)
 - [真珠](/characters/pearl)
+
+## 相关条目
+
+- [二相乐园](/locations/two-phase-paradise) • [幻造种](/concepts/phantom-species) • [愿力](/concepts/wish-power) • [真珠](/characters/pearl) • [「千愿之荫」谣](/books/千愿之荫谣)
+- [告当地居民书](/books/告当地居民书) • [星际和平公司](/factions/ipc) • [二维市](/locations/two-dimensional-city) • [开拓者](/characters/trailblazer) • [回归](/events/回归)

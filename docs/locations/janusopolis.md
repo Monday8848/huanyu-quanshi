@@ -82,3 +82,8 @@ navbox:
 - 地点：翁法罗斯、奥赫玛、斯缇科西亚、创世涡心
 - 概念：门径、火种、百界门、神谕
 - 事件：逐火之旅
+
+## 相关条目
+
+- [雅努斯](/concepts/janus) • [缇里西庇俄丝](/characters/tribbie) • [火种](/concepts/flame-seed) • [翁法罗斯](/locations/amphoreus) • [欧洛尼斯](/concepts/oranios)
+- [斯缇科西亚](/locations/styxia) • [逐火之旅](/events/amphoreus-flame-chase) • [黄金裔](/factions/chrysos-heirs)

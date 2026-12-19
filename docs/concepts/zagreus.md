@@ -78,3 +78,8 @@ navbox:
 - 地点：多洛斯、斯缇科西亚、奥赫玛
 - 概念：泰坦、黄金裔、半神、贼灵、黎明机器
 - 事件：逐火之旅、奥赫玛永夜
+
+## 相关条目
+
+- [火种](/concepts/flame-seed) • [赛飞儿](/characters/cipher) • [黄金裔](/factions/chrysos-heirs) • [半神](/concepts/demigod) • [十二泰坦](/concepts/titans)
+- [刻法勒](/concepts/kephale) • [奥赫玛](/locations/okhema) • [白厄](/characters/phainon) • [翁法罗斯](/locations/amphoreus)

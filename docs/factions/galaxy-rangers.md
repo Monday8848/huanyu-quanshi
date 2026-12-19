@@ -88,3 +88,8 @@ tags:
 | 星核猎手 | 无固定关系。都是通缉犯，但道路不同 |
 | 流光忆庭 | 无往来。游侠不关心记忆，只关心结果 |
 | 反物质军团 | 死敌。诛罗之死是账本上最重的一笔 |
+
+## 相关条目
+
+- [不死途](/characters/ashveil) • [黄泉](/characters/acheron) • [绝灭大君](/factions/lord-ravagers) • [命途](/concepts/path) • [自灭者](/factions/self-destroyers)
+- [星际和平公司](/factions/ipc) • [反物质军团](/factions/antimatter-legion) • [二相乐园](/locations/two-phase-paradise) • [幻月游戏](/concepts/moon-hunt-game) • [流光忆庭](/factions/garden-of-recollection)

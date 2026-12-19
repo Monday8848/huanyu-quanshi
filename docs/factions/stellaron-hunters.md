@@ -109,3 +109,9 @@ navbox:
 | 仙舟联盟 | 敌对。刃在罗浮犯下的事，仙舟至今记着 |
 | 星穹列车 | 若即若离，合作与对抗交替出现 |
 | 反物质军团 | 无直接冲突记录 |
+
+## 相关条目
+
+- [星核](/items/star-core) • [开拓者](/characters/trailblazer) • [流萤](/characters/firefly) • [银狼](/characters/silver-wolf) • [星穹列车](/factions/astral-express)
+- [卡芙卡](/characters/kafka) • [星际和平公司](/factions/ipc) • [大丽花](/characters/the-dahlia) • [命途](/concepts/path) • [星神](/concepts/aeon)
+- [匹诺康尼事件](/events/penacony-crisis) • [反物质军团](/factions/antimatter-legion) • [匹诺康尼](/locations/penacony)

@@ -147,3 +147,8 @@ navbox:
 翡翠在指针塔为星穹列车准备了一处办公室，给了他们五个系统时，在部长会议前争取这一票。
 
 在田的养子**肯尼斯•在田**——千星城的实际「管家」——起初不留情面地拒绝了游说，只留下一句「贸易的核心在于尊重」。列车组随后选择用舆论施压：释放「兽蜕苏醒」的消息，让公司不得不重视。
+
+## 相关条目
+
+- [石心十人](/factions/stonehearts) • [克里珀](/concepts/aeon-qlipoth) • [千星城](/locations/city-of-thousand-stars) • [钻石](/characters/diamond) • [博识学会](/factions/intelligentsia-guild)
+- [二相乐园](/locations/two-phase-paradise) • [家族](/factions/family) • [砂金](/characters/aventurine) • [托帕](/characters/topaz)

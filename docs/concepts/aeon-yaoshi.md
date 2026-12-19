@@ -65,3 +65,8 @@ tags:
 - [岚](/concepts/aeon-lan)
 - [丰饶（命途）](/concepts/path)
 - [星神](/concepts/aeon)
+
+## 相关条目
+
+- [星神](/concepts/aeon) • [建木](/concepts/ambrosial-arbor) • [命途](/concepts/path) • [《易镜窥奥》](/books/易镜窥奥) • [丰饶之民](/factions/denizens-of-abundance)
+- [魔阴身](/concepts/mara) • [求药使](/factions/medicine-seekers) • [博识学会](/factions/intelligentsia-guild)

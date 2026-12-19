@@ -54,3 +54,8 @@ tags:
 - [悲悼伶人](/factions/mourning-actors)
 - [终末（命途）](/concepts/path)
 - [末王](/concepts/aeon)
+
+## 相关条目
+
+- [末王](/concepts/aeon-terminus) • [悲悼伶人](/factions/mourning-actors) • [命途](/concepts/path) • [厄兆先锋](/factions/omen-vanguard) • [星神](/concepts/aeon)
+- [智库](/items/light-cones/智库)

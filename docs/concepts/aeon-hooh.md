@@ -49,3 +49,7 @@ tags:
 - [丹轮寺](/factions/danlun-temple)
 - [均衡（命途）](/concepts/path)
 - [星神](/concepts/aeon)
+
+## 相关条目
+
+- [丹轮寺](/factions/danlun-temple) • [仲裁官](/factions/arbiters) • [命途](/concepts/path)

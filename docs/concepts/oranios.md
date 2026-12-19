@@ -80,3 +80,9 @@ navbox:
 - 地点：命运重渊、雅努萨波利斯、翁法罗斯
 - 概念：泰坦、黄金裔、半神、命途、记忆
 - 事件：逐火之旅
+
+## 相关条目
+
+- [开拓者](/characters/trailblazer) • [翁法罗斯](/locations/amphoreus) • [火种](/concepts/flame-seed) • [命运重渊](/locations/janusopolis) • [长夜月](/characters/evernight)
+- [十二泰坦](/concepts/titans) • [三月七](/characters/march-7th) • [半神](/concepts/demigod) • [浮黎](/concepts/aeon-fuli) • [黄金裔](/factions/chrysos-heirs)
+- [缇宝](/characters/tribbie)

@@ -139,3 +139,9 @@ navbox:
 | 反物质军团 | 死敌。幻胧之乱与铁墓讨伐战都记在账上 |
 | 丰饶民 | 千年血仇。没有终战协议，只有下一次战争 |
 | 家族 | 无深交，但对家族在匹诺康尼的做法持保留态度 |
+
+## 相关条目
+
+- [丰饶民](/factions/denizens-of-abundance) • [建木](/concepts/ambrosial-arbor) • [魔阴身](/concepts/mara) • [云骑军](/factions/cloud-knights) • [景元](/characters/jing-yuan)
+- [镜流](/characters/jingliu) • [星神](/concepts/aeon) • [反物质军团](/factions/antimatter-legion) • [星穹列车](/factions/astral-express) • [药王秘传](/factions/disciples-of-sanctus-medicus)
+- [帝弓司命](/concepts/aeon-lan) • [丹鼎司](/factions/danding-si) • [仙舟「罗浮」](/locations/luofu) • [仙舟「曜青」](/locations/yaoqing)

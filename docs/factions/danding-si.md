@@ -62,3 +62,8 @@ navbox:
 - [白露](/characters/bailu)
 - [鳞渊境](/locations/scalegorge-waterscape)
 - [持明族](/concepts/vidyadhara)
+
+## 相关条目
+
+- [仙舟联盟](/factions/xianzhou-alliance) • [灵砂](/characters/lingsha) • [持明族](/concepts/vidyadhara) • [鳞渊境](/locations/scalegorge-waterscape) • [白露](/characters/bailu)
+- [仙舟「罗浮」](/locations/luofu) • [建木玄根](/concepts/ambrosial-arbor) • [飞霄](/characters/feixiao) • [椒丘](/characters/jiaoqiu) • [貊泽](/characters/moze)

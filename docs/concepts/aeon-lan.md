@@ -62,3 +62,8 @@ tags:
 - [药师](/concepts/aeon-yaoshi)
 - [巡猎（命途）](/concepts/path)
 - [星神](/concepts/aeon)
+
+## 相关条目
+
+- [星神](/concepts/aeon) • [仙舟联盟](/factions/xianzhou-alliance) • [命途](/concepts/path) • [药师](/concepts/aeon-yaoshi) • [《易镜窥奥》](/books/易镜窥奥)
+- [巡海游侠](/factions/galaxy-rangers) • [建木](/concepts/ambrosial-arbor)

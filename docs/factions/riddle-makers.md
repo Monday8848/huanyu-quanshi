@@ -52,3 +52,7 @@ tags:
 - [虚构史学家](/factions/historians-fiction)
 - [神秘（命途）](/concepts/path)
 - [迷思](/concepts/aeon)
+
+## 相关条目
+
+- [虚构史学家](/factions/historians-fiction) • [命途](/concepts/path) • [「神秘」](/concepts/aeon-mythus) • [星神](/concepts/aeon)

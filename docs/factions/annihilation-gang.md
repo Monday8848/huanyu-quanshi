@@ -58,3 +58,8 @@ tags:
 - [星核猎手](/factions/stellaron-hunters)
 - [毁灭（命途）](/concepts/path)
 - [纳努克](/concepts/aeon)
+
+## 相关条目
+
+- [纳努克](/concepts/aeon-nanook) • [佩拉](/characters/pela) • [反物质军团](/factions/antimatter-legion) • [星核猎手](/factions/stellaron-hunters) • [命途](/concepts/path)
+- [绝灭大君](/factions/lord-ravagers)

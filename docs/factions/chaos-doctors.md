@@ -80,3 +80,8 @@ tags:
 - [黄泉](/characters/acheron)
 - [虚无（命途）](/concepts/path)
 - [星神](/concepts/aeon)
+
+## 相关条目
+
+- [自灭者](/factions/self-destroyers) • [星神](/concepts/aeon) • [命途](/concepts/path) • [第Ⅸ机关](/factions/ninth-bureau) • [「虚无」](/concepts/aeon-ix)
+- [绝灭大君](/factions/lord-ravagers) • [「毁灭」](/concepts/aeon-nanook) • [黄泉](/characters/acheron)

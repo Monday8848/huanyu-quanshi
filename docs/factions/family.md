@@ -96,3 +96,9 @@ navbox:
 | 星穹列车 | 2.x 从礼遇到对立；危机后保持距离 |
 | 假面愚者 | 「同谐」的秩序与愚者的搅局天然冲突 |
 | 星核猎手 | 无公开往来 |
+
+## 相关条目
+
+- [匹诺康尼](/locations/penacony) • [「同谐」](/concepts/aeon-xype) • [星期日](/characters/sunday) • [知更鸟](/characters/robin) • [命途](/concepts/path)
+- [星神](/concepts/aeon) • [星际和平公司](/factions/ipc) • [「秩序」](/concepts/aeon-ena) • [《谐乐颂》](/books/谐乐颂) • [假面愚者](/factions/masked-fools)
+- [人间天堂](/events/人间天堂)

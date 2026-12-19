@@ -154,3 +154,9 @@ tags:
 - [铁墓](/characters/iron-tomb)
 - [幻胧之乱](/events/luofu-phantylia)
 - [毁灭（命途）](/concepts/path)
+
+## 相关条目
+
+- [「毁灭」](/concepts/aeon-nanook) • [归寂](/characters/guiji) • [铁墓](/characters/iron-tomb) • [星神](/concepts/aeon) • [反物质军团](/factions/antimatter-legion)
+- [命途](/concepts/path) • [博识学会](/factions/intelligentsia-guild) • [幻胧之乱](/events/luofu-phantylia) • [翁法罗斯](/locations/amphoreus) • [仙舟联盟](/factions/xianzhou-alliance)
+- [「智识」](/concepts/aeon-nous)

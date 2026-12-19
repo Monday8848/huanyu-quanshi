@@ -77,3 +77,8 @@ tags:
 - [巡海游侠](/factions/galaxy-rangers)
 - [丰饶（命途）](/concepts/path)
 - [星神](/concepts/aeon)
+
+## 相关条目
+
+- [药师](/concepts/aeon-yaoshi) • [仙舟联盟](/factions/xianzhou-alliance) • [巡海游侠](/factions/galaxy-rangers) • [步离人](/factions/borisin) • [命途](/concepts/path)
+- [「不朽」](/concepts/aeon-long) • [求药使](/factions/medicine-seekers) • [罗浮](/locations/luofu) • [星神](/concepts/aeon)

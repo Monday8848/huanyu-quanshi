@@ -57,3 +57,8 @@ tags:
 - [黄泉](/characters/acheron)
 - [虚无（命途）](/concepts/path)
 - [星神](/concepts/aeon)
+
+## 相关条目
+
+- [第Ⅸ机关](/factions/ninth-bureau) • [命途](/concepts/path) • [混沌医师](/factions/chaos-doctors) • [自灭者](/factions/self-destroyers) • [星神](/concepts/aeon)
+- [黄泉](/characters/acheron)

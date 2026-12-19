@@ -104,3 +104,9 @@ navbox:
 - [火种](/concepts/flame-seed)
 - 事件：[逐火之旅](/events/amphoreus-flame-chase)
 - 地点：[悬锋城](/locations/castrum-kremnos)、雅努萨波利斯、神悟树庭、哀地里亚、奥赫玛
+
+## 相关条目
+
+- [翁法罗斯](/locations/amphoreus) • [泰坦](/concepts/titans) • [奥赫玛](/locations/okhema) • [刻法勒](/concepts/kephale) • [火种](/concepts/flame-seed)
+- [雅努萨波利斯](/locations/janusopolis) • [尼卡多利](/concepts/nicadori) • [神悟树庭](/locations/grove-of-epiphany) • [逐火之旅](/events/amphoreus-flame-chase) • [瑟希斯](/concepts/seshis)
+- [悬锋城](/locations/castrum-kremnos)

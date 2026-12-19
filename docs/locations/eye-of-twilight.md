@@ -79,3 +79,9 @@ navbox:
 - 地点：翁法罗斯、奥赫玛、斯缇科西亚
 - 概念：天空、火种、半神、逐火之旅
 - 事件：天空之战、逐火之旅
+
+## 相关条目
+
+- [泰坦](/concepts/titans) • [艾格勒](/concepts/aegle) • [风堇](/characters/hyacine) • [翁法罗斯](/locations/amphoreus) • [逐火之旅](/events/amphoreus-flame-chase)
+- [火种](/concepts/flame-seed) • [斯缇科西亚](/locations/styxia) • [阿格莱雅](/characters/aglaea) • [奥赫玛](/locations/okhema) • [半神](/concepts/demigod)
+- [黄金裔](/factions/chrysos-heirs)

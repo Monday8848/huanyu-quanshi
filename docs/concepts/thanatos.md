@@ -81,3 +81,8 @@ navbox:
 - 地点：哀地里亚、斯缇科西亚、冥界、翁法罗斯
 - 概念：泰坦、黄金裔、半神、冥河、死龙
 - 事件：逐火之旅、冥界之行
+
+## 相关条目
+
+- [遐蝶](/characters/castorice) • [黄金裔](/factions/chrysos-heirs) • [半神](/concepts/demigod) • [翁法罗斯](/locations/amphoreus) • [十二泰坦](/concepts/titans)
+- [开拓者](/characters/trailblazer) • [斯缇科西亚](/locations/styxia) • [逐火之旅](/events/amphoreus-flame-chase) • [泰坦火种](/concepts/flame-seed)

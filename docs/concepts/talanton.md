@@ -76,3 +76,8 @@ navbox:
 - 地点：奥赫玛、翁法罗斯、斯缇科西亚
 - 概念：泰坦、黄金裔、半神、利衡币、黄金血
 - 事件：逐火之旅
+
+## 相关条目
+
+- [翁法罗斯](/locations/amphoreus) • [黄金裔](/factions/chrysos-heirs) • [刻律德菈](/characters/cerydra) • [利衡币](/items/balance-coin) • [火种](/concepts/flame-seed)
+- [十二泰坦](/concepts/titans) • [逐火之旅](/events/amphoreus-flame-chase) • [海瑟音](/characters/hysilens) • [半神](/concepts/demigod)

@@ -51,3 +51,8 @@ navbox:
 - [持明族](/concepts/vidyadhara)
 - [帝弓](/concepts/aeon-lan)
 - [云骑军](/factions/cloud-knights)
+
+## 相关条目
+
+- [仙舟联盟](/factions/xianzhou-alliance) • [持明族](/concepts/vidyadhara) • [旅行者](/factions/nameless) • [云骑军](/factions/cloud-knights) • [丰饶民](/factions/denizens-of-abundance)
+- [罗浮](/locations/luofu)

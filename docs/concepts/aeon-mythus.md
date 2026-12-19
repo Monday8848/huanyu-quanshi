@@ -50,3 +50,7 @@ tags:
 - [博识学会](/factions/intelligentsia-guild)
 - [神秘（命途）](/concepts/path)
 - [星神](/concepts/aeon)
+
+## 相关条目
+
+- [命途](/concepts/path) • [星神](/concepts/aeon) • [博识学会](/factions/intelligentsia-guild)

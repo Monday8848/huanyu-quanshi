@@ -74,3 +74,9 @@ navbox:
 - [幻月游戏](/concepts/moon-hunt-game)
 - [渡画泉隐](/locations/crossing-springs)
 - [花火](/characters/sparkle)
+
+## 相关条目
+
+- [二相乐园](/locations/two-phase-paradise) • [幻造种](/concepts/phantom-species) • [花火](/characters/sparkle) • [幻月游戏](/concepts/moon-hunt-game) • [星穹列车](/factions/astral-express)
+- [「欢愉」](/concepts/aeon-aha) • [火花](/characters/sparxie) • [星际和平公司](/factions/ipc) • [渡画泉隐](/locations/crossing-springs) • [开拓者](/characters/trailblazer)
+- [来古士](/characters/lycurgus) • [星神](/concepts/aeon)

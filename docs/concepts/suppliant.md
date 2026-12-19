@@ -52,3 +52,9 @@ navbox:
 - [愿力](/concepts/wish-power)
 - [归寂](/characters/guiji)
 - [绯英](/characters/evanescia)
+
+## 相关条目
+
+- [二相乐园](/locations/two-phase-paradise) • [愿力](/concepts/wish-power) • [幻月游戏](/concepts/moon-hunt-game) • [绯英](/characters/evanescia) • [「欢愉」](/concepts/aeon-aha)
+- [星神](/concepts/aeon) • [假面愚者](/factions/masked-fools) • [谒者面具](/items/hunter-mask) • [开拓者](/characters/trailblazer) • [归寂](/characters/guiji)
+- [匹诺康尼](/locations/penacony)

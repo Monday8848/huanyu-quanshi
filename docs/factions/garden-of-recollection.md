@@ -96,3 +96,9 @@ tags:
 | 星穹列车 | 有限合作。忆庭之镜是列车抵达翁法罗斯的关键 |
 | 巡海游侠 | 有旧怨。焚化工的「荷尔斯泰因大静默」让波提欧背负了不属于他的罪名 |
 | 焚化工 | 同源异流。一个要保存一切，一个要烧掉「无价值」的一切 |
+
+## 相关条目
+
+- [焚化工](/factions/incinerators) • [黑天鹅](/characters/black-swan) • [翁法罗斯](/locations/amphoreus) • [浮黎](/concepts/aeon-fuli) • [命途](/concepts/path)
+- [星穹列车](/factions/astral-express) • [巡海游侠](/factions/galaxy-rangers) • [家族](/factions/family) • [星神](/concepts/aeon) • [波提欧](/characters/boothill)
+- [花火](/characters/sparkle) • [黄泉](/characters/acheron)

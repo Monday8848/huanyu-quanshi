@@ -81,3 +81,8 @@ navbox:
 - 概念：黄金裔、半神、火种、铁墓、δ-me13
 - 地点：翁法罗斯、许珀耳、奥赫玛
 - 事件：逐火之旅、再创世
+
+## 相关条目
+
+- [黄金裔](/factions/chrysos-heirs) • [「毁灭」](/concepts/aeon-nanook) • [翁法罗斯](/locations/amphoreus) • [白厄](/characters/phainon) • [铁墓](/characters/iron-tomb)
+- [奥赫玛](/locations/okhema) • [绝灭大君](/factions/lord-ravagers) • [刻律德菈](/characters/cerydra) • [十二泰坦](/concepts/titans)

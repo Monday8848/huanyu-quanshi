@@ -52,3 +52,8 @@ tags:
 - [三月七](/characters/march-7th)
 - [记忆（命途）](/concepts/path)
 - [星神](/concepts/aeon)
+
+## 相关条目
+
+- [命途](/concepts/path) • [星神](/concepts/aeon) • [流光忆庭](/factions/garden-of-recollection) • [无漏净子](/factions/pure-ones) • [焚化工](/factions/incinerators)
+- [天才俱乐部](/factions/genius-society) • [博识尊](/concepts/aeon-nous) • [三月七](/characters/march-7th) • [黑塔](/characters/herta)

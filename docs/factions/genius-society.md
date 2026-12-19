@@ -74,3 +74,8 @@ tags:
 - [模拟宇宙](/concepts/simulated-universe)
 - [智识（命途）](/concepts/path)
 - [博识尊](/concepts/aeon)
+
+## 相关条目
+
+- [博识尊](/concepts/aeon-nous) • [博识学会](/factions/intelligentsia-guild) • [阮•梅](/characters/ruan-mei) • [黑塔](/characters/herta) • [命途](/concepts/path)
+- [星神](/concepts/aeon) • [模拟宇宙](/events/模拟宇宙) • [虚数之树](/concepts/imaginary-tree) • [火花](/characters/sparxie)

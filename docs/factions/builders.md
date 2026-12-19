@@ -60,3 +60,7 @@ tags:
 - [雅利洛-VI 永冬](/events/jarilo-winter)
 - [存护（命途）](/concepts/path)
 - [星神](/concepts/aeon)
+
+## 相关条目
+
+- [星神](/concepts/aeon) • [「存护」](/concepts/aeon-qlipoth) • [贝洛伯格](/locations/belobog) • [命途](/concepts/path) • [雅利洛-VI 永冬](/events/jarilo-winter)

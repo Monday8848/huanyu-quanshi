@@ -48,3 +48,8 @@ navbox:
 - [玉阙](/locations/yuque)
 - [方壶](/locations/fanghu)
 - [步离人](/factions/borisin)
+
+## 相关条目
+
+- [仙舟联盟](/factions/xianzhou-alliance) • [建木](/concepts/ambrosial-arbor) • [岁阳](/concepts/heliobus) • [补天司命](/concepts/aeon-qlipoth) • [步离人](/factions/borisin)
+- [琥珀](/items/light-cones/琥珀) • [方壶](/locations/fanghu) • [玉阙](/locations/yuque) • [朱明](/locations/zhuming)

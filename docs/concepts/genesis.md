@@ -65,3 +65,9 @@ navbox:
 缇宝算过：记忆中的逐火者是「三千万世」乘以「十二」，等着他们归还的火种有四亿枚。
 
 「身体」本该受「心灵」的制约。于是他们覆写铁墓「毁灭」的方程式，把它冲刷成一片「空白」——这一次的再创世不是重跑一遍世界，而是给世界换一个答案。
+
+## 相关条目
+
+- [翁法罗斯](/locations/amphoreus) • [铁墓](/characters/iron-tomb) • [昔涟](/characters/cyrene) • [刻法勒](/concepts/kephale) • [回归](/events/回归)
+- [火种](/concepts/flame-seed) • [「毁灭」](/concepts/aeon-nanook) • [黄金裔](/factions/chrysos-heirs) • [开拓者](/characters/trailblazer) • [《如我所书》](/events/如我所书)
+- [「记忆」](/concepts/aeon-fuli)

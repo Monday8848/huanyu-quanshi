@@ -56,3 +56,8 @@ navbox:
 - [开拓（命途）](/concepts/path)
 - [姬子](/characters/himeko)
 - [瓦尔特](/characters/welt)
+
+## 相关条目
+
+- [阿基维利](/concepts/aeon-akivili) • [星神](/concepts/aeon) • [星穹列车](/factions/astral-express) • [瓦尔特](/characters/welt) • [姬子](/characters/himeko)
+- [智库](/items/light-cones/智库) • [开拓者](/characters/trailblazer) • [三月七](/characters/march-7th) • [丹恒](/characters/dan-heng) • [命途](/concepts/path)

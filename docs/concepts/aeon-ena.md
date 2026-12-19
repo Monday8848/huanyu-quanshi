@@ -69,3 +69,8 @@ tags:
 - [希佩](/concepts/aeon-xype)
 - [秩序（命途）](/concepts/path)
 - [星神](/concepts/aeon)
+
+## 相关条目
+
+- [命途](/concepts/path) • [天外合唱班](/factions/celestial-choir) • [寰宇蝗灾](/events/寰宇蝗灾) • [星期日](/characters/sunday) • [蝗灾中的世界](/books/蝗灾中的世界：重建秩序丛书宣传单)
+- [匹诺康尼](/locations/penacony) • [星核猎手](/factions/stellaron-hunters) • [流梦礁](/locations/dreamflux-reef) • [希佩](/concepts/aeon-xype)

@@ -64,3 +64,8 @@ tags:
 - [博识学会](/factions/intelligentsia-guild)
 - [神秘（命途）](/concepts/path)
 - [迷思](/concepts/aeon)
+
+## 相关条目
+
+- [反物质军团](/factions/antimatter-legion) • [迷思](/concepts/aeon-mythus) • [命途](/concepts/path) • [博识学会](/factions/intelligentsia-guild) • [星神](/concepts/aeon)
+- [智库](/items/light-cones/智库) • [谜语人](/factions/riddle-makers)

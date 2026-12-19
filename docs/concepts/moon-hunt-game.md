@@ -70,3 +70,9 @@ navbox:
 - [愿力](/concepts/wish-power)
 - [新一届幻月游戏](/events/moon-hunt-4x)
 - [阿哈](/concepts/aeon-aha)
+
+## 相关条目
+
+- [谒者](/concepts/suppliant) • [愿力](/concepts/wish-power) • [阿哈](/concepts/aeon-aha) • [二相乐园](/locations/two-phase-paradise) • [星神](/concepts/aeon)
+- [幻月游戏秘传记录](/books/幻月游戏秘传记录) • [新一届幻月游戏](/events/moon-hunt-4x) • [家族](/factions/family) • [讲义：幻造种演化假说选](/books/讲义：幻造种演化假说选) • [虚构史学家](/factions/historians-fiction)
+- [古弁才天国](/locations/crossing-springs) • [假面愚者](/factions/masked-fools)

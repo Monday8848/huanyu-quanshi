@@ -86,3 +86,8 @@ tags:
 | 流光忆庭 | 学术竞争。一个研究记忆，一个收藏记忆 |
 | 仙舟联盟 | 有合作。星历 5749 年博学士军团曾参战，助玉阙击退倏忽 |
 | 黑塔空间站 | 有往来。模拟宇宙项目与学会的研究方向高度重叠 |
+
+## 相关条目
+
+- [亚婆离](/characters/yapoli) • [星际和平公司](/factions/ipc) • [真理医生](/characters/dr-ratio) • [天才俱乐部](/factions/genius-society) • [命途](/concepts/path)
+- [模拟宇宙](/events/模拟宇宙) • [星神](/concepts/aeon) • [黑塔空间站](/locations/herta-space-station) • [绝灭大君](/factions/lord-ravagers) • [流光忆庭](/factions/garden-of-recollection)

@@ -57,3 +57,7 @@ tags:
 - [揽镜人](/factions/mirror-holders)
 - [纯美（命途）](/concepts/path)
 - [伊德莉拉](/concepts/aeon)
+
+## 相关条目
+
+- [伊德莉拉](/concepts/aeon-idrila) • [命途](/concepts/path) • [银枝](/characters/argenti) • [揽镜人](/factions/mirror-holders)

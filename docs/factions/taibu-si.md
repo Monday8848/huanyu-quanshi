@@ -56,3 +56,7 @@ navbox:
 - [仙舟联盟](/factions/xianzhou-alliance)
 - [符玄](/characters/fu-xuan)
 - [玉阙](/locations/yuque)
+
+## 相关条目
+
+- [仙舟联盟](/factions/xianzhou-alliance) • [符玄](/characters/fu-xuan) • [罗浮](/locations/luofu) • [仙舟「玉阙」](/locations/yuque) • [博识尊](/concepts/aeon-nous)

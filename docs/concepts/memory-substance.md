@@ -52,3 +52,8 @@ tags:
 官方对忆质的解释始终留有余地。它来自哪里、为什么某些星球储量特别丰富、开采殆尽之后会发生什么——这些问题都还没有答案。
 
 有一种推测是：忆质与「记忆」星神浮黎有关，甚至是浮黎存在的某种副产物。这个说法目前没有直接证据，但能解释忆质为什么会集中在少数区域。
+
+## 相关条目
+
+- [「记忆」](/concepts/aeon-fuli) • [匹诺康尼危机](/events/penacony-crisis) • [家族](/factions/family) • [命途](/concepts/path) • [星神](/concepts/aeon)
+- [匹诺康尼](/locations/penacony)

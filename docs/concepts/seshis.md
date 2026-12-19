@@ -81,3 +81,8 @@ navbox:
 - 地点：神悟树庭、奥赫玛、翁法罗斯
 - 概念：泰坦、黄金裔、半神、创生若虫、黑潮
 - 事件：逐火之旅、树庭之灾
+
+## 相关条目
+
+- [那刻夏](/characters/anaxa) • [火种](/concepts/flame-seed) • [神悟树庭](/locations/grove-of-epiphany) • [黄金裔](/factions/chrysos-heirs) • [翁法罗斯](/locations/amphoreus)
+- [十二泰坦](/concepts/titans) • [逐火之旅](/events/amphoreus-flame-chase) • [奥赫玛](/locations/okhema)

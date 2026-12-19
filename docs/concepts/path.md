@@ -54,3 +54,8 @@ tags:
 它与设定上的命途归属多数时候一致——景元是巡猎，砂金是存护——但并不严格对应。判断一个角色的设定归属，要看剧情与角色故事，不能只看卡片。
 
 这个区分很重要：把机制命途当设定命途，会得出「所有毁灭角色都信奉纳努克」这类明显错误的结论。
+
+## 相关条目
+
+- [星神](/concepts/aeon) • [命途行者](/concepts/pathstrider) • [阿基维利](/concepts/aeon-akivili) • [纳努克](/concepts/aeon-nanook) • [太一](/concepts/aeon-ena)
+- [希佩](/concepts/aeon-xype) • [塔伊兹育罗斯](/concepts/aeon-tayzzyronth) • [奥博洛斯](/concepts/aeon-oroboros) • [伊德莉拉](/concepts/aeon-idrila)

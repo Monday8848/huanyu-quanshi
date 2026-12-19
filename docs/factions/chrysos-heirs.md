@@ -98,3 +98,9 @@ navbox:
 - 概念：半神、火种、黄金血、创世神谕、再创世、铁墓
 - 地点：翁法罗斯、奥赫玛、创世涡心
 - 事件：逐火之旅、再创世
+
+## 相关条目
+
+- [火种](/concepts/flame-seed) • [阿格莱雅](/characters/aglaea) • [开拓者](/characters/trailblazer) • [白厄](/characters/phainon) • [刻律德菈](/characters/cerydra)
+- [尼卡多利](/concepts/nicadori) • [欧洛尼斯](/concepts/oranios) • [塞纳托斯](/concepts/thanatos) • [「毁灭」](/concepts/aeon-nanook) • [艾格勒](/concepts/aegle)
+- [刻法勒](/concepts/kephale) • [瑟希斯](/concepts/seshis) • [翁法罗斯](/locations/amphoreus)

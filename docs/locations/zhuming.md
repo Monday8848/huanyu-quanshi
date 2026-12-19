@@ -55,3 +55,8 @@ navbox:
 - [曜青](/locations/yaoqing)
 - [岁阳](/concepts/heliobus)
 - [云璃](/characters/yunli)
+
+## 相关条目
+
+- [岁阳](/concepts/heliobus) • [仙舟联盟](/factions/xianzhou-alliance) • [工造司](/locations/artisanship-commission) • [云璃](/characters/yunli) • [云骑军](/factions/cloud-knights)
+- [罗浮](/locations/luofu) • [曜青](/locations/yaoqing)

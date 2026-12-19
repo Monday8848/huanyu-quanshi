@@ -59,3 +59,8 @@ tags:
 模拟宇宙是黑塔空间站最重要的设施，也是空间站存在的主要理由之一。
 
 空间站危机之后，模拟宇宙的运行没有中断。黑塔对入侵事件的态度很明确：只要数据还在，其他损失都可以接受。
+
+## 相关条目
+
+- [命途](/concepts/path) • [星神](/concepts/aeon) • [黑塔空间站](/locations/herta-space-station) • [天才俱乐部](/factions/genius-society) • [空间站危机](/events/space-station-crisis)
+- [阮•梅](/characters/ruan-mei)

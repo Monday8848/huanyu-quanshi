@@ -53,3 +53,8 @@ tags:
 - [匹诺康尼](/locations/penacony)
 - [同谐（命途）](/concepts/path)
 - [星神](/concepts/aeon)
+
+## 相关条目
+
+- [匹诺康尼](/locations/penacony) • [家族](/factions/family) • [命途](/concepts/path) • [知更鸟](/characters/robin) • [《谐乐颂》](/books/谐乐颂)
+- [忆域迷因](/concepts/memory-zone-meme) • [星期日](/characters/sunday)

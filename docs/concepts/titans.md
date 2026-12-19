@@ -105,3 +105,9 @@ navbox:
 - 概念：火种、半神、黄金裔、黄金血、创世神谕、德谬歌
 - 地点：翁法罗斯、创世涡心
 - 事件：逐火之旅、再创世
+
+## 相关条目
+
+- [火种](/concepts/flame-seed) • [翁法罗斯](/locations/amphoreus) • [星神](/concepts/aeon) • [欧洛尼斯](/concepts/oranios) • [吉奥里亚](/concepts/georia)
+- [尼卡多利](/concepts/nicadori) • [塞纳托斯](/concepts/thanatos) • [艾格勒](/concepts/aegle) • [黄金裔](/factions/chrysos-heirs) • [刻法勒](/concepts/kephale)
+- [瑟希斯](/concepts/seshis) • [扎格列斯](/concepts/zagreus)

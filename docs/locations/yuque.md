@@ -48,3 +48,8 @@ navbox:
 - [符玄](/characters/fu-xuan)
 - [持明族](/concepts/vidyadhara)
 - [太卜司](/factions/taibu-si)
+
+## 相关条目
+
+- [太卜司](/factions/taibu-si) • [仙舟联盟](/factions/xianzhou-alliance) • [符玄](/characters/fu-xuan) • [方壶](/locations/fanghu) • [遍智天君](/concepts/aeon-nous)
+- [持明族](/concepts/vidyadhara) • [丰饶民](/factions/denizens-of-abundance)

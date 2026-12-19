@@ -56,3 +56,7 @@ tags:
 - [家族](/factions/family)
 - [秩序（命途）](/concepts/path)
 - [太一](/concepts/aeon)
+
+## 相关条目
+
+- [太一](/concepts/aeon-ena) • [命途](/concepts/path) • [家族](/factions/family) • [星神](/concepts/aeon) • [智库](/items/light-cones/智库)

@@ -127,3 +127,9 @@ navbox:
 - 势力：黄金裔、黑潮、反物质军团
 - 地点：奥赫玛、悬锋城、雅努萨波利斯、神悟树庭、斯缇科西亚、创世涡心
 - 概念：火种、半神、再创世、铁墓、δ-me13
+
+## 相关条目
+
+- [黄金裔](/factions/chrysos-heirs) • [悬锋城](/locations/castrum-kremnos) • [再创世](/concepts/genesis) • [铁墓](/characters/iron-tomb) • [雅努萨波利斯](/locations/janusopolis)
+- [奥赫玛](/locations/okhema) • [十二泰坦](/concepts/titans) • [火种](/concepts/flame-seed) • [神悟树庭](/locations/grove-of-epiphany) • [开拓者](/characters/trailblazer)
+- [黑潮](/concepts/black-tide)

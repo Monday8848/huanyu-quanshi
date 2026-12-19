@@ -61,3 +61,8 @@ navbox:
 星核危机解决后，贝洛伯格开始重建。封闭的通道重新打开，供暖系统改造，上层与下层的关系被摆到台面上重新谈。
 
 这不会是一个顺利的过程。十几年的隔阂，不是一次胜利就能抹掉的。
+
+## 相关条目
+
+- [雅利洛-VI](/locations/jarilo-vi) • [银鬃铁卫](/factions/silvermane-guard) • [地火](/factions/wildfire) • [星核](/items/star-core) • [布洛妮娅](/characters/bronya)
+- [可可利亚](/characters/cocolia) • [「存护」](/concepts/aeon-qlipoth) • [磐岩镇](/locations/boulder-town) • [行政区](/locations/administrative-district)

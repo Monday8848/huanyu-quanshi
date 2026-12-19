@@ -74,3 +74,8 @@ navbox:
 - 地点：翁法罗斯、奥赫玛
 - 概念：理性、火种、创生若虫、黑潮
 - 事件：树庭之灾、逐火之旅
+
+## 相关条目
+
+- [瑟希斯](/concepts/seshis) • [那刻夏](/characters/anaxa) • [火种](/concepts/flame-seed) • [翁法罗斯](/locations/amphoreus) • [泰坦](/concepts/titans)
+- [奥赫玛](/locations/okhema) • [墨涅塔](/concepts/mnemta) • [遐蝶](/characters/castorice) • [黑潮造物](/concepts/black-tide) • [黄金裔](/factions/chrysos-heirs)

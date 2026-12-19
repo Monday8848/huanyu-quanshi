@@ -87,3 +87,9 @@ tags:
 | 星核猎手 | 无合作。双方都在追逐毁灭，但方向不同 |
 | 巡海游侠 | 死敌。诛罗之死是游侠最著名的一战 |
 | 泯灭帮 | 不承认。泯灭帮自认践行毁灭，纳努克从未回应 |
+
+## 相关条目
+
+- [铁墓](/characters/iron-tomb) • [纳努克](/concepts/aeon-nanook) • [绝灭大君](/factions/lord-ravagers) • [翁法罗斯](/locations/amphoreus) • [命途](/concepts/path)
+- [星核猎手](/factions/stellaron-hunters) • [巡海游侠](/factions/galaxy-rangers) • [星穹列车](/factions/astral-express) • [泯灭帮](/factions/annihilation-gang) • [星神](/concepts/aeon)
+- [星际和平公司](/factions/ipc)

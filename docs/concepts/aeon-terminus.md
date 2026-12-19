@@ -59,3 +59,8 @@ tags:
 - [归寂](/characters/guiji)
 - [终末（命途）](/concepts/path)
 - [星神](/concepts/aeon)
+
+## 相关条目
+
+- [命途](/concepts/path) • [星神](/concepts/aeon) • [星核猎手](/factions/stellaron-hunters) • [厄兆先锋](/factions/omen-vanguard) • [归寂](/characters/guiji)
+- [花火](/characters/sparkle) • [二相乐园](/locations/two-phase-paradise) • [「毁灭」](/concepts/aeon-nanook) • [开拓者](/characters/trailblazer) • [阿哈](/concepts/aeon-aha)

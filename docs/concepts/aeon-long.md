@@ -47,3 +47,8 @@ tags:
 - [仙舟联盟](/factions/xianzhou-alliance)
 - [不朽（命途）](/concepts/path)
 - [星神](/concepts/aeon)
+
+## 相关条目
+
+- [命途](/concepts/path) • [持明族](/concepts/vidyadhara) • [仙舟联盟](/factions/xianzhou-alliance) • [白露](/characters/bailu) • [丹恒](/characters/dan-heng)
+- [罗浮](/locations/luofu) • [鳞渊境](/locations/scalegorge-waterscape) • [建木](/concepts/ambrosial-arbor)

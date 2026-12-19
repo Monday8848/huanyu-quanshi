@@ -68,3 +68,8 @@ tags:
 - [丰饶之民](/factions/denizens-of-abundance)
 - [仲裁官](/factions/arbiters)
 - [均衡（命途）](/concepts/path)
+
+## 相关条目
+
+- [步离人](/factions/borisin) • [「巡猎」](/concepts/aeon-lan) • [「丰饶」](/concepts/aeon-yaoshi) • [星神](/concepts/aeon) • [丰饶之民](/factions/denizens-of-abundance)
+- [琥珀](/items/light-cones/琥珀) • [仙舟联盟](/factions/xianzhou-alliance) • [「均衡」](/concepts/aeon-hooh) • [仲裁官](/factions/arbiters) • [命途](/concepts/path)

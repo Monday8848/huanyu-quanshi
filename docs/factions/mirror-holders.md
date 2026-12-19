@@ -56,3 +56,7 @@ tags:
 - [纯美骑士团](/factions/knights-of-beauty)
 - [纯美（命途）](/concepts/path)
 - [伊德莉拉](/concepts/aeon)
+
+## 相关条目
+
+- [伊德莉拉](/concepts/aeon-idrila) • [纯美骑士团](/factions/knights-of-beauty) • [命途](/concepts/path) • [星神](/concepts/aeon)

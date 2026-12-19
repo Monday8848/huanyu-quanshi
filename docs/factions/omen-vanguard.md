@@ -57,3 +57,8 @@ tags:
 - [绝灭大君](/factions/lord-ravagers)
 - [终末（命途）](/concepts/path)
 - [末王](/concepts/aeon)
+
+## 相关条目
+
+- [末王](/concepts/aeon-terminus) • [葬仪知宾](/factions/funeral-attendants) • [命途](/concepts/path) • [绝灭大君](/factions/lord-ravagers) • [星神](/concepts/aeon)
+- [「毁灭」](/concepts/aeon-nanook) • [智库](/items/light-cones/智库)

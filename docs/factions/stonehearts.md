@@ -233,3 +233,9 @@ PV 中属于他的画面是「**财神爷神龛**」——香火、供品、以�
 - 苍刚、玛瑙的**外文名**（中文资料仅存代号）；
 - 「叛徒」的最终身份；
 - 玛瑙长期缺席的原因，以及该位置是否已经轮替。
+
+## 相关条目
+
+- [基石](/items/stoneheart) • [砂金](/characters/aventurine) • [钻石](/characters/diamond) • [舒俱](/characters/sugilite) • [二相乐园](/locations/two-phase-paradise)
+- [欧泊](/characters/opal) • [琥珀王](/concepts/aeon-qlipoth) • [龙晶](/characters/obsidian) • [匹诺康尼](/locations/penacony) • [千星城](/locations/city-of-thousand-stars)
+- [翡翠](/characters/jade) • [星际和平公司](/factions/ipc)

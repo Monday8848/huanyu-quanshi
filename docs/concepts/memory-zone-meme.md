@@ -36,3 +36,8 @@ navbox:
 - [忆质](/concepts/memory-substance)
 - [加拉赫](/characters/gallagher)
 - [黑天鹅](/characters/black-swan)
+
+## 相关条目
+
+- [忆域](/concepts/memory-zone) • [匹诺康尼](/locations/penacony) • [黑天鹅](/characters/black-swan) • [加拉赫](/characters/gallagher) • [忆灵](/concepts/memosprites)
+- [「神秘」](/concepts/aeon-mythus) • [流梦礁](/locations/dreamflux-reef) • [家族](/factions/family) • [流萤](/characters/firefly) • [忆质](/concepts/memory-substance)

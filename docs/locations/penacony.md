@@ -119,3 +119,9 @@ tags:
 2.0–2.2 的主线「[匹诺康尼危机](/events/penacony-crisis)」发生在梦境之城：家族借「谐乐大典」之名，试图把整座梦境推向「齐响诗班」的结局；星穹列车、公司、星核猎手三方在此交汇。[砂金](/characters/aventurine)作为公司代表登上匹诺康尼，是这场博弈里最关键的赌徒之一。
 
 3.8 的主线「[橡木鸣蛀之梦](/events/oak-borer-dream)」回到匹诺康尼：歌斐木把自己的意识杀死、化成四条律令，企图在梦中再造寰宇蝗灾、让太一复生。[流萤](/characters/firefly)、[黑天鹅](/characters/black-swan)、[大丽花](/characters/the-dahlia)等人阻止了他。匹诺康尼的梦没有再次闭合，但代价是另一些记忆被烧掉。
+
+## 相关条目
+
+- [家族](/factions/family) • [白日梦酒店](/locations/dreamjolt-hotel) • [「秩序」](/concepts/aeon-ena) • [希佩](/concepts/aeon-xype) • [忆质](/concepts/memory-substance)
+- [星际和平公司](/factions/ipc) • [黄金的时刻](/locations/golden-hour) • [大丽花](/characters/the-dahlia) • [知更鸟](/characters/robin) • [命途](/concepts/path)
+- [匹诺康尼大剧院](/locations/penacony-grand-theater)

@@ -60,3 +60,8 @@ tags:
 - [博识学会](/factions/intelligentsia-guild)
 - [智识（命途）](/concepts/path)
 - [星神](/concepts/aeon)
+
+## 相关条目
+
+- [星神](/concepts/aeon) • [《易镜窥奥》](/books/易镜窥奥) • [博识学会](/factions/intelligentsia-guild) • [天才俱乐部](/factions/genius-society) • [命途](/concepts/path)
+- [太卜司](/factions/taibu-si)

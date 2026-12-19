@@ -62,3 +62,8 @@ tags:
 - [太一](/concepts/aeon-ena)
 - [繁育（命途）](/concepts/path)
 - [星神](/concepts/aeon)
+
+## 相关条目
+
+- [星神](/concepts/aeon) • [命途](/concepts/path) • [《易镜窥奥》](/books/易镜窥奥) • [虫群](/factions/swarm) • [琥珀](/items/light-cones/琥珀)
+- [太一](/concepts/aeon-ena) • [《蝗灾中的世界：重建秩序》丛书宣传单](/books/蝗灾中的世界：重建秩序丛书宣传单) • [博识学会](/factions/intelligentsia-guild)

@@ -84,3 +84,8 @@ navbox:
 - 地点：奥赫玛、神悟树庭、翁法罗斯
 - 概念：泰坦、黄金裔、半神、创生若虫、金丝
 - 事件：逐火之旅、奥赫玛永夜
+
+## 相关条目
+
+- [阿格莱雅](/characters/aglaea) • [奥赫玛](/locations/okhema) • [翁法罗斯](/locations/amphoreus) • [瑟希斯](/concepts/seshis) • [火种](/concepts/flame-seed)
+- [逐火之旅](/events/amphoreus-flame-chase) • [黄金裔](/factions/chrysos-heirs) • [半神](/concepts/demigod) • [刻律德菈](/characters/cerydra) • [泰坦](/concepts/titans)

@@ -85,3 +85,8 @@ navbox:
 - 地点：雅努萨波利斯（命运重渊）、翁法罗斯
 - 概念：泰坦、黄金裔、半神、黄金血、黑潮
 - 事件：逐火之旅
+
+## 相关条目
+
+- [火种](/concepts/flame-seed) • [缇宝](/characters/tribbie) • [雅努萨波利斯](/locations/janusopolis) • [黄金裔](/factions/chrysos-heirs) • [半神](/concepts/demigod)
+- [翁法罗斯](/locations/amphoreus) • [十二泰坦](/concepts/titans)

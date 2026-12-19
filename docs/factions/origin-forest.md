@@ -63,3 +63,8 @@ tags:
 - [博识学会](/factions/intelligentsia-guild)
 - [巡海游侠](/factions/galaxy-rangers)
 - [智识（命途）](/concepts/path)
+
+## 相关条目
+
+- [天才俱乐部](/factions/genius-society) • [「智识」](/concepts/aeon-nous) • [命途](/concepts/path) • [失控](/events/失控) • [博识学会](/factions/intelligentsia-guild)
+- [巡海游侠](/factions/galaxy-rangers)

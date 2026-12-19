@@ -77,3 +77,8 @@ navbox:
 - 地点：翁法罗斯、冥界、创世涡心、奥赫玛
 - 概念：冥河、死龙、满溢之杯、黑潮
 - 事件：冥界之行、逐火之旅
+
+## 相关条目
+
+- [遐蝶](/characters/castorice) • [法吉娜](/concepts/fagina) • [海瑟音](/characters/hysilens) • [翁法罗斯](/locations/amphoreus) • [开拓者](/characters/trailblazer)
+- [刻律德菈](/characters/cerydra) • [奥赫玛](/locations/okhema) • [缇宝](/characters/tribbie) • [黄金裔](/factions/chrysos-heirs)

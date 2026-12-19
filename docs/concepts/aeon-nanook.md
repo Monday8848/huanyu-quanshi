@@ -61,3 +61,8 @@ tags:
 - [厄兆先锋](/factions/omen-vanguard)
 - [毁灭（命途）](/concepts/path)
 - [星神](/concepts/aeon)
+
+## 相关条目
+
+- [星神](/concepts/aeon) • [命途](/concepts/path) • [反物质军团](/factions/antimatter-legion) • [绝灭大君](/factions/lord-ravagers) • [令使](/concepts/emanator)
+- [《易镜窥奥》](/books/易镜窥奥) • [厄兆先锋](/factions/omen-vanguard) • [泯灭帮](/factions/annihilation-gang)

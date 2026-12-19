@@ -101,3 +101,9 @@ navbox:
 - 概念：半神、黄金裔、创世神谕、再创世、灵水盆、铁墓
 - 地点：创世涡心、翁法罗斯
 - 事件：逐火之旅、再创世
+
+## 相关条目
+
+- [再创世](/concepts/genesis) • [翁法罗斯](/locations/amphoreus) • [十二泰坦](/concepts/titans) • [黄金裔](/factions/chrysos-heirs) • [扎格列斯](/concepts/zagreus)
+- [雅努斯](/concepts/janus) • [吉奥里亚](/concepts/georia) • [尼卡多利](/concepts/nicadori) • [欧洛尼斯](/concepts/oranios) • [塞纳托斯](/concepts/thanatos)
+- [逐火之旅](/events/amphoreus-flame-chase) • [艾格勒](/concepts/aegle)

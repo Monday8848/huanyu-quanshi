@@ -73,3 +73,8 @@ tags:
 - [第Ⅸ机关](/factions/ninth-bureau)
 - [悲悼伶人](/factions/mourning-actors)
 - [虚无（命途）](/concepts/path)
+
+## 相关条目
+
+- [混沌医师](/factions/chaos-doctors) • [「虚无」](/concepts/aeon-ix) • [星神](/concepts/aeon) • [黄泉](/characters/acheron) • [悲悼伶人](/factions/mourning-actors)
+- [第Ⅸ机关](/factions/ninth-bureau) • [命途](/concepts/path) • [天才俱乐部](/factions/genius-society) • [绝灭大君](/factions/lord-ravagers) • [巡海游侠](/factions/galaxy-rangers)

@@ -73,3 +73,9 @@ navbox:
 - [阿兰](/characters/alan)
 - [空间站危机](/events/space-station-crisis)
 - [阮•梅](/characters/ruan-mei)
+
+## 相关条目
+
+- [阿兰](/characters/alan) • [天才俱乐部](/factions/genius-society) • [艾丝妲](/characters/asta) • [阮•梅](/characters/ruan-mei) • [星际和平公司](/factions/ipc)
+- [空间站危机](/events/space-station-crisis) • [禁闭舱段](/locations/seclusion-zone) • [收容舱段](/locations/storage-zone) • [基座舱段](/locations/base-zone) • [支援舱段](/locations/supply-zone)
+- [主控舱段](/locations/master-control-zone)

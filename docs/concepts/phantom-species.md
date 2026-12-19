@@ -77,3 +77,9 @@ navbox:
 - [幻月游戏](/concepts/moon-hunt-game)
 - [渡画泉隐](/locations/crossing-springs)
 - [二维市](/locations/two-dimensional-city)
+
+## 相关条目
+
+- [愿力](/concepts/wish-power) • [二相乐园](/locations/two-phase-paradise) • [星际和平公司](/factions/ipc) • [幻月游戏](/concepts/moon-hunt-game) • [二维市](/locations/two-dimensional-city)
+- [幽灵也能读懂的幻造种科普](/books/幽灵也能读懂的幻造种科普) • [讲义：幻造种演化假说选](/books/讲义：幻造种演化假说选) • [渡画泉隐套餐价目表](/books/渡画泉隐套餐价目表) • [绘世学院校规](/books/绘世学院校规) • [悲悼伶人](/factions/mourning-actors)
+- [博识学会](/factions/intelligentsia-guild) • [寰宇蝗灾](/events/寰宇蝗灾)

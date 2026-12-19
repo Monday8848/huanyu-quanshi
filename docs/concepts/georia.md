@@ -80,3 +80,8 @@ navbox:
 - 地点：翁法罗斯、悬锋城、奥赫玛
 - 概念：泰坦、黄金裔、半神、黄金血
 - 事件：逐火之旅、黄金战争
+
+## 相关条目
+
+- [翁法罗斯](/locations/amphoreus) • [火种](/concepts/flame-seed) • [黄金裔](/factions/chrysos-heirs) • [丹恒•腾荒](/characters/dan-heng-permansor-terrae) • [刻律德菈](/characters/cerydra)
+- [十二泰坦](/concepts/titans) • [半神](/concepts/demigod) • [地火](/factions/wildfire) • [逐火之旅](/events/amphoreus-flame-chase)

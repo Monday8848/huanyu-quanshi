@@ -68,3 +68,8 @@ tags:
 - [贝洛伯格](/locations/belobog)
 - [存护（命途）](/concepts/path)
 - [星神](/concepts/aeon)
+
+## 相关条目
+
+- [星神](/concepts/aeon) • [《易镜窥奥》](/books/易镜窥奥) • [星际和平公司](/factions/ipc) • [命途](/concepts/path) • [贝洛伯格](/locations/belobog)
+- [筑城者](/factions/builders) • [令使](/concepts/emanator)

@@ -80,3 +80,8 @@ navbox:
 - 地点：斯缇科西亚、翁法罗斯、奥赫玛
 - 概念：泰坦、黄金裔、半神、黑潮
 - 事件：逐火之旅、黄金战争
+
+## 相关条目
+
+- [海瑟音](/characters/hysilens) • [火种](/concepts/flame-seed) • [斯缇科西亚](/locations/styxia) • [翁法罗斯](/locations/amphoreus) • [黄金裔](/factions/chrysos-heirs)
+- [半神](/concepts/demigod) • [刻律德菈](/characters/cerydra) • [十二泰坦](/concepts/titans)

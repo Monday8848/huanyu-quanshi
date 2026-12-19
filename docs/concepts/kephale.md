@@ -92,3 +92,8 @@ navbox:
 - 地点：奥赫玛、创世涡心、翁法罗斯
 - 概念：泰坦、黄金裔、半神、创世神谕、再创世、铁墓
 - 事件：逐火之旅、再创世
+
+## 相关条目
+
+- [火种](/concepts/flame-seed) • [白厄](/characters/phainon) • [黄金裔](/factions/chrysos-heirs) • [翁法罗斯](/locations/amphoreus) • [奥赫玛](/locations/okhema)
+- [黑潮](/concepts/black-tide) • [十二泰坦](/concepts/titans) • [逐火之旅](/events/amphoreus-flame-chase) • [再创世](/concepts/genesis) • [半神](/concepts/demigod)

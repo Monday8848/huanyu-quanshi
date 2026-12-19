@@ -80,3 +80,8 @@ navbox:
 - 地点：奥赫玛、翁法罗斯、昏光庭院
 - 概念：泰坦、黄金裔、半神、逐火之旅
 - 事件：逐火之旅、奥赫玛永夜
+
+## 相关条目
+
+- [风堇](/characters/hyacine) • [火种](/concepts/flame-seed) • [翁法罗斯](/locations/amphoreus) • [晨昏之眼](/locations/eye-of-twilight) • [逐火之旅](/events/amphoreus-flame-chase)
+- [半神](/concepts/demigod) • [十二泰坦](/concepts/titans) • [黄金裔](/factions/chrysos-heirs) • [奥赫玛](/locations/okhema)

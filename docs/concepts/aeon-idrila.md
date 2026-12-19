@@ -58,3 +58,8 @@ tags:
 - [揽镜人](/factions/mirror-holders)
 - [纯美（命途）](/concepts/path)
 - [星神](/concepts/aeon)
+
+## 相关条目
+
+- [命途](/concepts/path) • [星神](/concepts/aeon) • [揽镜人](/factions/mirror-holders) • [《易镜窥奥》](/books/易镜窥奥) • [纯美骑士团](/factions/knights-of-beauty)
+- [博识学会](/factions/intelligentsia-guild)

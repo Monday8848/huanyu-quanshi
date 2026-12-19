@@ -47,3 +47,8 @@ tags:
 - [阿哈](/concepts/aeon-aha)
 - [贪饕（命途）](/concepts/path)
 - [星神](/concepts/aeon)
+
+## 相关条目
+
+- [星神](/concepts/aeon) • [阿哈](/concepts/aeon-aha) • [命途](/concepts/path) • [花火](/characters/sparkle) • [开拓者](/characters/trailblazer)
+- [奥博洛斯攻略计划书](/books/奥博洛斯攻略计划书) • [悲悼伶人](/factions/mourning-actors) • [假面愚者](/factions/masked-fools)

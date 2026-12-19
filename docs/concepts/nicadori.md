@@ -82,3 +82,8 @@ navbox:
 - 地点：悬锋城、奥赫玛、翁法罗斯
 - 概念：泰坦、黄金裔、半神、天谴之锋、黑潮
 - 事件：悬锋之围、逐火之旅
+
+## 相关条目
+
+- [悬锋城](/locations/castrum-kremnos) • [万敌](/characters/mydei) • [火种](/concepts/flame-seed) • [黄金裔](/factions/chrysos-heirs) • [奥赫玛](/locations/okhema)
+- [翁法罗斯](/locations/amphoreus) • [半神](/concepts/demigod) • [十二泰坦](/concepts/titans)

@@ -63,3 +63,8 @@ tags:
 - [无名客](/factions/nameless)
 - [开拓（命途）](/concepts/path)
 - [星神](/concepts/aeon)
+
+## 相关条目
+
+- [星神](/concepts/aeon) • [命途](/concepts/path) • [无名客](/factions/nameless) • [《易镜窥奥》](/books/易镜窥奥) • [星穹列车](/factions/astral-express)
+- [星核猎手](/factions/stellaron-hunters) • [开拓者](/characters/trailblazer) • [阿哈](/concepts/aeon-aha)

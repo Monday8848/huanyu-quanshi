@@ -66,3 +66,7 @@ tags:
 - [仙舟联盟](/factions/xianzhou-alliance)
 - [丰饶（命途）](/concepts/path)
 - [星神](/concepts/aeon)
+
+## 相关条目
+
+- [药师](/concepts/aeon-yaoshi) • [丰饶之民](/factions/denizens-of-abundance) • [仙舟联盟](/factions/xianzhou-alliance) • [命途](/concepts/path) • [星神](/concepts/aeon)

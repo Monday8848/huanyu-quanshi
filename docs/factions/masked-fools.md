@@ -109,3 +109,9 @@ navbox:
 幻月游戏的入场券叫「欢愉假面」——谒者身份的证明。每逢幻月满盈，仪式展开，从谒者中脱颖而出者，「欢愉」便会垂迹，聆听胜者所求，并分享其权柄一分钟。
 
 对一群把「有趣」当作唯一准则的人来说，这个游戏的规则本身就是最大的乐子。
+
+## 相关条目
+
+- [悲悼伶人](/factions/mourning-actors) • [阿哈](/concepts/aeon-aha) • [二相乐园](/locations/two-phase-paradise) • [星神](/concepts/aeon) • [匹诺康尼](/locations/penacony)
+- [舒俱](/characters/sugilite) • [谒者](/concepts/suppliant) • [幻月游戏](/concepts/moon-hunt-game) • [卡卡瓦夏](/characters/aventurine) • [花火](/characters/sparkle)
+- [火花](/characters/sparxie)

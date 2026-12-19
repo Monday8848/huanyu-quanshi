@@ -64,3 +64,8 @@ tags:
 | 星穹列车 | 列车组介入并解决了星核危机，双方保持联系 |
 | 反物质军团 | 无直接占领记录，但星核的存在本身就是吸引源 |
 | 仙舟联盟 | 距离遥远，无实质往来 |
+
+## 相关条目
+
+- [星核](/items/star-core) • [贝洛伯格](/locations/belobog) • [星际和平公司](/factions/ipc) • [反物质军团](/factions/antimatter-legion) • [仙舟联盟](/factions/xianzhou-alliance)
+- [星穹列车](/factions/astral-express) • [银鬃铁卫](/factions/silvermane-guard)

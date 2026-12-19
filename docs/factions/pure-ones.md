@@ -67,3 +67,8 @@ tags:
 - [忆域](/concepts/memory-zone)
 - [记忆（命途）](/concepts/path)
 - [浮黎](/concepts/aeon)
+
+## 相关条目
+
+- [「记忆」](/concepts/aeon-fuli) • [长夜月](/characters/evernight) • [三月七](/characters/march-7th) • [命途](/concepts/path) • [流光忆庭](/factions/garden-of-recollection)
+- [令使](/concepts/emanator) • [星神](/concepts/aeon) • [忆域](/concepts/memory-zone)

@@ -66,3 +66,8 @@ tags:
 - [巡海游侠](/factions/galaxy-rangers)
 - [虚无（命途）](/concepts/path)
 - [星神](/concepts/aeon)
+
+## 相关条目
+
+- [天才俱乐部](/factions/genius-society) • [命途](/concepts/path) • [巡海游侠](/factions/galaxy-rangers) • [「虚无」](/concepts/aeon-ix) • [混沌医师](/factions/chaos-doctors)
+- [自灭者](/factions/self-destroyers) • [星神](/concepts/aeon)

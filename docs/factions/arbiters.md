@@ -53,3 +53,7 @@ tags:
 - [丹轮寺](/factions/danlun-temple)
 - [均衡（命途）](/concepts/path)
 - [互](/concepts/aeon)
+
+## 相关条目
+
+- [命途](/concepts/path) • [「均衡」](/concepts/aeon-hooh) • [丹轮寺](/factions/danlun-temple)

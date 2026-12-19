@@ -63,3 +63,9 @@ navbox:
 - 地点：翁法罗斯、奥赫玛、命运重渊
 - 概念：永夜之帷、记忆、浮黎、黑潮
 - 事件：逐火之旅、再创世
+
+## 相关条目
+
+- [翁法罗斯](/locations/amphoreus) • [白厄](/characters/phainon) • [欧洛尼斯](/concepts/oranios) • [昔涟](/characters/cyrene) • [浮黎](/concepts/aeon-fuli)
+- [黑潮](/concepts/black-tide) • [开拓者](/characters/trailblazer) • [奥赫玛](/locations/okhema) • [长夜月](/characters/evernight) • [命运重渊](/locations/janusopolis)
+- [黄金裔](/factions/chrysos-heirs)

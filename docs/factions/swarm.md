@@ -62,3 +62,7 @@ tags:
 - [繁育（命途）](/concepts/path)
 - [星神](/concepts/aeon)
 - [反物质军团](/factions/antimatter-legion)
+
+## 相关条目
+
+- [塔伊兹育罗斯](/concepts/aeon-tayzzyronth) • [星神](/concepts/aeon) • [反物质军团](/factions/antimatter-legion) • [命途行者](/concepts/pathstrider)

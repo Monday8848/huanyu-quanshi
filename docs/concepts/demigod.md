@@ -102,3 +102,9 @@ navbox:
 - 概念：泰坦、火种、黄金血、创世神谕、再创世
 - 地点：翁法罗斯、奥赫玛、创世涡心
 - 事件：逐火之旅、再创世
+
+## 相关条目
+
+- [黄金裔](/factions/chrysos-heirs) • [海瑟音](/characters/hysilens) • [阿格莱雅](/characters/aglaea) • [刻律德菈](/characters/cerydra) • [翁法罗斯](/locations/amphoreus)
+- [风堇](/characters/hyacine) • [万敌](/characters/mydei) • [遐蝶](/characters/castorice) • [缇里西庇俄丝](/characters/tribbie) • [那刻夏](/characters/anaxa)
+- [再创世](/concepts/genesis) • [十二泰坦](/concepts/titans)

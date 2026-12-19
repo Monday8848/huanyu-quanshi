@@ -88,3 +88,8 @@ navbox:
 - 人物：刻法勒、阿格莱雅、刻律德菈、白厄、赛飞儿
 - 概念：黎明机器、金丝、逐火之旅、黑潮
 - 事件：奥赫玛永夜、逐火之旅
+
+## 相关条目
+
+- [刻法勒](/concepts/kephale) • [翁法罗斯](/locations/amphoreus) • [云石天宫](/locations/cloudstone-palace) • [逐火之旅](/events/amphoreus-flame-chase) • [黄金裔](/factions/chrysos-heirs)
+- [阿格莱雅](/characters/aglaea) • [黑潮](/concepts/black-tide) • [雅努萨波利斯](/locations/janusopolis) • [刻律德菈](/characters/cerydra) • [法吉娜](/concepts/fagina)

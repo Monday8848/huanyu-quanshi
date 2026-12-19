@@ -66,3 +66,8 @@ navbox:
 - **舒俱**：石心十人之一，悲悼伶人出身。他自己的说法是「如今连酒馆都不再欢迎伶人了。还有哪里比公司更适合欣赏悲剧的舞台呢？」
 
 官方智库的「成员」栏目前为空，除舒俱外没有点名的伶人。
+
+## 相关条目
+
+- [阿哈](/concepts/aeon-aha) • [假面愚者](/factions/masked-fools) • [舒俱](/characters/sugilite) • [石心十人](/factions/stonehearts) • [命途](/concepts/path)
+- [二相乐园](/locations/two-phase-paradise) • [欢愉星神](/characters/aha) • [智库](/items/light-cones/智库)

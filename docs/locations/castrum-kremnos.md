@@ -82,3 +82,8 @@ navbox:
 - 地点：翁法罗斯、奥赫玛
 - 概念：天谴之锋、火种、半神、裂魂仪式
 - 事件：悬锋之围、逐火之旅
+
+## 相关条目
+
+- [尼卡多利](/concepts/nicadori) • [万敌](/characters/mydei) • [奥赫玛](/locations/okhema) • [翁法罗斯](/locations/amphoreus) • [泰坦](/concepts/titans)
+- [黄金裔](/factions/chrysos-heirs) • [半神](/concepts/demigod) • [黑潮](/concepts/black-tide) • [火种](/concepts/flame-seed)

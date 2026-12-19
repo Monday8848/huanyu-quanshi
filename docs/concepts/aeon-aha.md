@@ -58,3 +58,8 @@ tags:
 - [奥博洛斯](/concepts/aeon-oroboros)
 - [欢愉（命途）](/concepts/path)
 - [星神](/concepts/aeon)
+
+## 相关条目
+
+- [星神](/concepts/aeon) • [假面愚者](/factions/masked-fools) • [《易镜窥奥》](/books/易镜窥奥) • [悲悼伶人](/factions/mourning-actors) • [命途](/concepts/path)
+- [花火](/characters/sparkle) • [奥博洛斯](/concepts/aeon-oroboros) • [补天司命](/concepts/aeon-qlipoth)
