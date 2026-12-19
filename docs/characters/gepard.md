@@ -79,3 +79,8 @@ navbox:
 - [希儿](/characters/seele)
 - [雅利洛-VI 永冬](/events/jarilo-winter)
 - [存护（命途）](/concepts/path)
+
+## 相关条目
+
+- 布洛妮娅、希儿
+- 贝洛伯格、银鬃铁卫

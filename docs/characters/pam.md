@@ -51,3 +51,8 @@ navbox:
 - [丹恒](/characters/dan-heng)
 - [三月七](/characters/march-7th)
 - [瓦尔特](/characters/welt)
+
+## 相关条目
+
+- 丹恒、姬子、三月七、瓦尔特
+- 星穹列车

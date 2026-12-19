@@ -58,3 +58,8 @@ navbox:
 - [黑塔空间站](/locations/herta-space-station)
 - [艾丝妲](/characters/asta)
 - [空间站危机](/events/space-station-crisis)
+
+## 相关条目
+
+- 艾丝妲、黑塔
+- 星际和平公司

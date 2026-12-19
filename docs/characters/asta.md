@@ -59,3 +59,8 @@ navbox:
 - [黑塔](/characters/herta)
 - [空间站危机](/events/space-station-crisis)
 - [阿兰](/characters/alan)
+
+## 相关条目
+
+- 黑塔、阿兰
+- 星际和平公司

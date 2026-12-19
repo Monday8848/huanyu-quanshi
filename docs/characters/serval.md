@@ -60,3 +60,8 @@ navbox:
 - [杰帕德](/characters/gepard)
 - [银鬃铁卫](/factions/silvermane-guard)
 - [佩拉](/characters/pela)
+
+## 相关条目
+
+- 杰帕德、佩拉
+- 贝洛伯格

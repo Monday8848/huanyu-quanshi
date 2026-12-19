@@ -63,3 +63,8 @@ navbox:
 - [贝洛伯格](/locations/belobog)
 - [希露瓦](/characters/serval)
 - [可可利亚](/characters/cocolia)
+
+## 相关条目
+
+- 希露瓦、可可利亚、玲可
+- 贝洛伯格、银鬃铁卫

@@ -59,3 +59,7 @@ navbox:
 - [仙舟联盟](/factions/xianzhou-alliance)
 - [岁阳](/concepts/heliobus)
 - [丹鼎司](/factions/danding-si)
+
+## 相关条目
+
+- 仙舟联盟

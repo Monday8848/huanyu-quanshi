@@ -57,3 +57,8 @@ navbox:
 - [虎克](/characters/hook)
 - [希儿](/characters/seele)
 - [贝洛伯格](/locations/belobog)
+
+## 相关条目
+
+- 虎克、希儿
+- 地火

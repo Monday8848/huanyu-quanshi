@@ -97,3 +97,8 @@ tags:
 - [天才俱乐部](/factions/genius-society)
 - [模拟宇宙](/concepts/simulated-universe)
 - [同谐（命途）](/concepts/path)
+
+## 相关条目
+
+- 黑塔
+- 天才俱乐部

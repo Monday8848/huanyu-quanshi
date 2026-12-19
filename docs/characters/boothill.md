@@ -85,3 +85,8 @@ tags:
 - [星际和平公司](/factions/ipc)
 - [黄泉](/characters/acheron)
 - [巡猎（命途）](/concepts/path)
+
+## 相关条目
+
+- 黄泉
+- 巡海游侠

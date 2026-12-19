@@ -89,3 +89,8 @@ tags:
 - [刃](/characters/blade)
 - [流萤](/characters/firefly)
 - [虚无（命途）](/concepts/path)
+
+## 相关条目
+
+- 卡芙卡、流萤
+- 星核猎手

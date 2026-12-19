@@ -61,3 +61,7 @@ navbox:
 - [太卜司](/factions/taibu-si)
 - [仙舟联盟](/factions/xianzhou-alliance)
 - [帝弓](/concepts/aeon-lan)
+
+## 相关条目
+
+- 仙舟联盟

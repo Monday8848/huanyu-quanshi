@@ -74,3 +74,8 @@ tags:
 - [天才俱乐部](/factions/genius-society)
 - [模拟宇宙](/concepts/simulated-universe)
 - [空间站危机](/events/space-station-crisis)
+
+## 相关条目
+
+- 大黑塔、阮•梅
+- 天才俱乐部
